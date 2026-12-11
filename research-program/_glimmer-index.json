@@ -1,0 +1,4616 @@
+{
+  "schema": "glimmer/v0.8.0",
+  "dataset-name": "Open Neural Discovery Commons",
+  "created": "2026-12-11T17:04:20Z",
+  "root-node": "program-open-neural-discovery-commons",
+  "generated-at": "2026-12-11T17:04:56Z",
+  "node-count": 174,
+  "nodes": [
+    {
+      "id": "dataset-abide1-pcp-cc400",
+      "type": "dataset",
+      "path": "datasets/dataset-abide1-pcp-cc400.md",
+      "name": "ABIDE I Preprocessed Connectomes Project (CC400, N=871)",
+      "modified": "2026-12-11T17:04:55Z",
+      "provenance-hash": "83bbd18df98a0d456d90473e4ff381f3767a6c36c42ff695d5f3ac2c589a9d26",
+      "summary": "Multi-site (20 sites, N=871) open clinical Autism Brain Imaging Data Exchange I resting-state fMRI cohort used as an open-public Tier-C benchmark.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-adhd200-cpac-fmriprep",
+      "type": "dataset",
+      "path": "datasets/dataset-adhd200-cpac-fmriprep.md",
+      "name": "ADHD-200 Clinical Multi-Site Resting-State fMRI (N=155)",
+      "modified": "2026-12-11T17:04:55Z",
+      "provenance-hash": "54b837d45026b50bc5c25ea4cc00a996fea4de76074ebb2820a6ce89adbf4569",
+      "summary": "Open clinical ADHD-200 pediatric/adolescent fMRI benchmark cohort (N=155) for cross-site zero-shot generalization on open-public Tier-C compute.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-ads-enclave-policy-anchor",
+      "type": "dataset",
+      "path": "datasets/dataset-ads-enclave-policy-anchor.md",
+      "name": "Adolescent Development Study (ADS) — Institutional Enclave Policy Anchor",
+      "modified": "2026-12-11T17:04:55Z",
+      "provenance-hash": "ecd7172bdb71074e131dad94dcf8c6f75fd2e4e2f726b716118acf3523919be0",
+      "summary": "Controlled-access longitudinal multimodal cohort (fMRI, 3-shell HARDI, 0.70mm T1w/T2w myelin). Tier-A restricted-irb policy anchor: jobs targeting this node must route strictly to…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000003",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000003.md",
+      "name": "Physiological Properties and Behavioral Correlates of Hippocampal Granule Cells and Mossy Cells (DANDI:000003)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "e7b86639473af8203e4e8023a59030796c604d82b38a04de4852199fa69ea8c4",
+      "summary": "Silicon probe recordings from the dentate gyrus and CA3 of 16 freely moving mice (101 sessions), from Senzai and Buzsaki (2017), \"Physiological Properties and Behavioral Correlate…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000019",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000019.md",
+      "name": "Human ECoG speaking consonant-vowel syllables (DANDI:000019)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "3da1b0dbf69b773e51b5e7b5c00ba4773fbe281cc94e43331228cae1e587a031",
+      "summary": "The enclosed data is collected using a high-density 256-channel electrocorticography (ECoG) array implanted in human patients during treatment for epilepsy. The subjects are readi…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000041",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000041.md",
+      "name": "Network Homeostasis and State Dynamics of Neocortical Sleep (DANDI:000041)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "04d3944d363e198204ffb3a6940142f135e7536e53f0a503b246a47a1969c9ba",
+      "summary": "Data was recorded using silicon probe electrodes in the frontal cortices of male Long Evans rats between 4-7 months of age. The design was to have no specific behavior, task or st…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000044",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000044.md",
+      "name": "Diversity in neural firing dynamics supports both rigid and learned hippocampal sequences (DANDI:000044)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "674586cf93f7bd25ab998ac49b6def06da397fc7d7376b20506877d4434fab80",
+      "summary": "This data set is composed of eight bilateral silicon-probe multi-cellular electrophysiological recordings performed on four male Long-Evans rats in the Buzsáki lab at NYU. These r…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000055",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000055.md",
+      "name": "AJILE12: Long-term naturalistic human intracranial neural recordings and pose (DANDI:000055)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "2b9736342f1d57d15a3e433fcae5c34992aafb7526b2314fd910f61f631ee43d",
+      "summary": "Understanding the neural basis of human movement in naturalistic scenarios is critical for expanding neuroscience research beyond constrained laboratory paradigms. The neural corr…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000056",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000056.md",
+      "name": "Internally organized mechanisms of the head direction sense (DANDI:000056)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "7c33b1e873ca4460b96065af26494cc85b4cfcc1e334515fe58690c21ef19a7c",
+      "summary": "The head-direction (HD) system functions as a compass, with member neurons robustly increasing their firing rates when the animal's head points in a specific direction. HD neurons…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000059",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000059.md",
+      "name": "Cooling of Medial Septum Reveals Theta Phase Lag Coordination of Hippocampal Cell Assemblies (DANDI:000059)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "81a6d02b29fdbcb59c1ca6dd139f494ea472418c6ca1bf74fc6a453fd7d72a7a",
+      "summary": "Hippocampal theta oscillations coordinate neuronal firing to support memory and spatial navigation. The medial septum (MS) is critical in theta generation by two possible mechanis…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000067",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000067.md",
+      "name": "Behavior-dependent short-term assembly dynamics in the medial prefrontal cortex (DANDI:000067)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "c4326f4bacb861edf0fcce0189b04d9c96424fd5c11ba2900d029360bf929d80",
+      "summary": "Although short-term plasticity is believed to play a fundamental role in cortical computation, empirical evidence bearing on its role during behavior is scarce. Here we looked for…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000070",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000070.md",
+      "name": "Neural population dynamics during reaching (DANDI:000070)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "f8bcbc675b921344a540d8bf9bd68400ab15b7f4cba2e1789c47792e2167c6e4",
+      "summary": "Monkeys recordings of Motor Cortex (M1) and dorsal Premotor Cortex (PMd) using two 96 channel high density Utah Arrays (Blackrock Microsystems) while performing reaching tasks wit…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000121",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000121.md",
+      "name": "Structure and variability of delay activity in premotor cortex (DANDI:000121)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "7e18a02694f70a9480becd9c4a0a39644782a7e05b617191ff9cf5a357b72c13",
+      "summary": "Extracellular physiology data of monkeys implanted with 96 channel Blackrock Utah arrays in the Motor cortex and Premotor cortex. Each file contains a sessions worth of data for o…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000127",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000127.md",
+      "name": "Area2_Bump: macaque somatosensory area 2 spiking activity during reaching with perturbations (DANDI:000127)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "431d3e9095e06d7dc261f22f6e3d4e22b987965807ccaf2a54019b0994d6f7ba",
+      "summary": "This dataset contains sorted unit spiking times and behavioral data from a macaque performing a reaching task with perturbations. In the experimental task, the subject performed d…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000128",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000128.md",
+      "name": "MC_Maze: macaque primary motor and dorsal premotor cortex spiking activity during delayed reaching (DANDI:000128)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "8f7351ba7b583d0cfd90566124ec21341f6da761637adcaad96aaaadba187dc2",
+      "summary": "This dataset contains sorted unit spiking times and behavioral data from a macaque performing a delayed reaching task. The experimental task was a center-out reaching task with ob…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000130",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000130.md",
+      "name": "DMFC_RSG: macaque dorsomedial frontal cortex spiking activity during time interval reproduction task (DANDI:000130)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "350052e18bb243d9171e71b58d99a9d19ef3d9cc527f86aa1166d52c6965bae1",
+      "summary": "This dataset contains sorted unit spiking times from a macaque performing a time-interval reproduction task. In the experimental task, the monkey was presented with two stimuli se…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000147",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000147.md",
+      "name": "PPC_Finger: human posterior parietal cortex recordings during attempted finger movements (DANDI:000147)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "ec8084bab5fbe674aff93c9674fc4299da741828ba43642a83de04de4790b6db",
+      "summary": "This dataset contains neural activity and trial information from a tetraplegic human participant performing a brain-computer interface (BCI) finger press task. Neural activity was…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000213",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000213.md",
+      "name": "Transformation of a Spatial Map across the Hippocampal-Lateral Septal Circuit (DANDI:000213)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "491d991a8f7b3664ee8cc510e086483e06b72cd791154d7ac6131e40d2aa4e31",
+      "summary": "The hippocampus constructs a map of the environment. How this “cognitive map” is utilized by other brain regions to guide behavior remains unexplored. To examine how neuronal firi…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000218",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000218.md",
+      "name": "Routing of Hippocampal Ripples to Subcortical Structures via the Lateral Septum (DANDI:000218)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "9ee1db2120fa04af72cdc77652659f10fb290bc0efb4e81a07357ed46e3d6323",
+      "summary": "The mnemonic functions of hippocampal sharp wave ripples (SPW-Rs) have been studied extensively. Because hippocampal outputs affect not only cortical but also subcortical targets,…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000252",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000252.md",
+      "name": "Finger_RL: human intracortical recordings during attempted finger movements of right and left hands (DANDI:000252)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "c29784a6a7166f12c9754e9a1ac23717bdfe615375a8f19ca82dc9cbd8b1a950",
+      "summary": "This dataset contains single-neuron recordings from two tetraplegic human participants as they attempted individual finger movements. One participant had an electrode array implan…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000397",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000397.md",
+      "name": "Large-scale neural recordings with single neuron resolution using Neuropixels probes in human cortex (DANDI:000397)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "14fa0d344895073c2ccaaf788f94325f1e929decd54d118b67937e1e64ce79c7",
+      "summary": "Recent advances in multi-electrode array technology have made it possible to monitor large neuronal ensembles at cellular resolution in animal models. In humans, however, current…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000401",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000401.md",
+      "name": "touchExploration: human S1 recordings with multisensory tactile stimuli in arm and finger (DANDI:000401)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "70a877325b39a5c4d19ed46fb41ae394934ac89e3d4088dac814cf78067afb76",
+      "summary": "This dataset is composed of electrophysiology data from a tetraplegic human participant implanted with two 48 channel Utah arrays (Blackrock) in S1 area 1 in the arm topographic r…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000404",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000404.md",
+      "name": "Monkey 2D cursor BMI (DANDI:000404)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "c56141d2805aaabf8618d456b105f5a74e41f1666be5b4a2079416456701d5a0",
+      "summary": "This dataset includes binned spike count data (chronic microwire arrays in PMd/M1) and brain-machine-interface behavioral data (2D cursor kinematics, target locations, trials) fro…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000469",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000469.md",
+      "name": "Dataset of human-single neuron activity during a Sternberg working memory task. (DANDI:000469)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "4bd38dfdae53a70e99f954ea003ea1a4bb6ce3ce2e857a1cf9066ed8f566975f",
+      "summary": "We present a dataset of 1809 single neurons recorded from the human medial temporal lobe (amygdala and hippocampus) and medial frontal lobe (anterior cingulate cortex, pre-supplem…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000473",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000473.md",
+      "name": "Esr1+ hypothalamic-habenula neurons shape aversive states. (DANDI:000473)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "cb010b6842971a8d327f09412ea82af4310e3c3558716ffe9a929365e0901023",
+      "summary": "Prefrontal cortex (PFC) high-density extracellular recordings (Neuropixels) in head-fixed mice during an aversive-conditioning task. Neuronal responses to internally generated (i.…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000552",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000552.md",
+      "name": "Preconfigured dynamics in the hippocampus are guided by embryonic birthdate and rate of neurogenesis (DANDI:000552)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "a8278c08633a9b88642f2384bfa7417faae7b47b44aa43e7610341ab0d8ae8fe",
+      "summary": "The incorporation of novel information into the hippocampal network is likely be constrained by its innate architecture and internally generated activity patterns. However, the or…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000559",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000559.md",
+      "name": "Spontaneous behaviour is structured by reinforcement without explicit reward (DANDI:000559)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "a314ea1a74ba9c75f0c6b3f9493db777e62acf2869fae36d48d0df939f1ebcb4",
+      "summary": "Spontaneous animal behaviour is built from action modules that are concatenated by the brain into sequences. However, the neural mechanisms that guide the composition of naturalis…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000568",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000568.md",
+      "name": "Probing subthreshold dynamics of hippocampal neurons by pulsed optogenetics (DANDI:000568)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "170e53191bfd532e8a318dfe2e843e8655559dce1765db9e5585c2a817d35733",
+      "summary": "Understanding how excitatory (E) and inhibitory (I) inputs are integrated by neurons requires monitoring their subthreshold behavior. We probed the subthreshold dynamics using opt…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000571",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000571.md",
+      "name": "Intracranial recordings using BCI2000 and the CorTec BrainInterchange (DANDI:000571)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "f349d0439bf5cec064106ad689593aa3b1cd7b0e4d345dcd21c01d428399855c",
+      "summary": "An Ecosystem of Technology and Protocols for Adaptive Neuromodulation Research in HumansThis study aims to develop an ecosystem for the purpose of neuromodulation using the CorTec…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000578",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000578.md",
+      "name": "Neural correlates of individual facial recognition in a social wasp (DANDI:000578)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "53f75e600111c1673d59ca19f74134a16b0a3cd3e92dcc39d140252f5b6c49b2",
+      "summary": "Raw electrophysiological dataset using 64-channel silicon probes and affiliated meta data: animal information, raw voltage data, stimulus set video and images, presentation order,…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000620",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000620.md",
+      "name": "Multi-object working memory in macaque frontal cortex (N. Watters, J. Gabel, J. Tenenbaum, M. Jazayeri) (DANDI:000620)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "1a57416ee0e4ab7c156310f8a5fe00c3d0d74c85da12f477486cc62e41aa7c73",
+      "summary": "Dataset for macaque multi-object working memory task with frontal cortex neurophysiology recordings.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000623",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000623.md",
+      "name": "Data for: Multimodal single-neuron, intracranial EEG, and fMRI brain responses during movie watching in human patients (DANDI:000623)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "acb7fe1fd1b38499a40af265f52676a430abbff49cebec4b636f37a2f5a9d039",
+      "summary": "We present a multimodal dataset of intracranial recordings, fMRI, and eye tracking in 20 participants during movie watching. Recordings consist of single neurons, local field pote…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000628",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000628.md",
+      "name": "Extracellular recording along macaque ventral visual pathway during natural image free viewing (DANDI:000628)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "090f7a1b5cdc78a30707889175442a63ac6c927c6cb346da75cdf9b472d9030e",
+      "summary": "Recordings spanning six areas in the macaque ventral visual pathway (V1, V2 ,V4, PIT, CIT, AIT; primarily in CIT and AIT) including 679 experimental sessions, 883 hours, 13 monkey…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000678",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000678.md",
+      "name": "Pupil and movement measurements during mouse auditory and visual discrimination (DANDI:000678)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "6dbba897d27060564b32f4c6df31603f9fd89b0e2a656a08e29a7aef7f252fa1",
+      "summary": "Pupil diameter, face motion energy, and locomotion speed measures recorded during sensory discrimination behavior of head-fixed mice. Subjects classify the frequency of an auditor…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000688",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000688.md",
+      "name": "Long-term recordings of motor and premotor cortical spiking activity during reaching in monkeys (DANDI:000688)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "0ae588fbb43b4f4cb9eb363a257b871dae7790949415c98a63b1d33e1a6030a2",
+      "summary": "This dataset contains electrophysiology and behavioral data from three macaques performing either a center-out task or a continuous random target acquisition task. Neural activity…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000718",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000718.md",
+      "name": "Offline ensemble co-reactivation links memories across days (DANDI:000718)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "f24ab0d98fe1dabadb74432645fe809b2c845b7c067431fb9d4f04034ee56f1e",
+      "summary": "Memories are encoded in neural ensembles during learning and are stabilized by post-learning reactivation. Integrating recent experiences into existing memories ensures that memor…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000939",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000939.md",
+      "name": "Large-scale recordings of head direction cells in mouse postsubiculum (DANDI:000939)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "23a1f1ea9c8cf261fbc741f50c522fecd4a22297d5881f07a4acd2fed90060a5",
+      "summary": "Electrophysiological recordings from mouse postsubiculum (dorsal presubiculum) - a cortical region in which most excitatory cells are head-direction cells. Data collected using 64…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000941",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000941.md",
+      "name": "FALCON Benchmark M1-A: primary motor cortex recordings in primate during reach-to-grasp task (DANDI:000941)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "551f4c6d20f6156b124ee83292b49d0f20342b4fd6f080dd4b11f73a1df6be47",
+      "summary": "This dataset contains multiunit spiking times and behavioral data from a macaque performing a reach-to-grasp task. The experimental task was a center-out reaching task with four d…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000953",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000953.md",
+      "name": "FALCON Benchmark M2: primary motor cortex recordings in primate during finger movement (DANDI:000953)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "5f1f32ab40c8c918d29fdefebda0b8d48709eaa67711567ed0d7b7a41cbc6d1b",
+      "summary": "This dataset contains multiunit spiking times and behavioral data from a macaque in a finger movement task. The experimental task was to move two finger groups according to target…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000954",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000954.md",
+      "name": "FALCON Benchmark H1: Human 7DoF Reach and Grasp Motor BCI (DANDI:000954)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "e19f3faa72eab883233164d895bf8ea0aebfc46c2faf8adf679193d73caa653b",
+      "summary": "The dataset contains neural activity from a period of open loop calibration from a human participant with an intracortical brain computer interface. This data was collected under…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000959",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000959.md",
+      "name": "Closed-loop microstimulations of the orbitofrontal cortex during real-life gaze interaction enhance dynamic social attention (DANDI:000959)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "c2ffefad94545c0047361a51ffef3a2338d95ec471fa66d84403e9d5a74d87c8",
+      "summary": "These are the raw and processed data accompanying our manuscript \"Closed-loop microstimulations of the orbitofrontal cortex during real-life gaze interaction enhance dynamic socia…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-000986",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-000986.md",
+      "name": "Auditory cortex Neuropixels recordings and pupil diameter traces from mice during passive exposure to pure tones (DANDI:000986)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "39684860898ea8544d27e684d5cd8ebb8bd5a9d7df33853f677893b2b08172d6",
+      "summary": "In these experiments, neural activity was recorded from auditory cortex of behaving mice during passive tone presentation and arousal state was simultaneously monitored using pupi…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001038",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001038.md",
+      "name": "Unique functional responses differentially map onto genetic subtypes of dopamine neurons (DANDI:001038)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "780cf52c2b357f9158cf5d77c9ac8e633f5f6b490679d3d3b5d8c5b6b76ba93f",
+      "summary": "Dopamine neurons are characterized by their response to unexpected rewards, but they also fire during movement and aversive stimuli. Dopamine neuron diversity has been observed ba…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001046",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001046.md",
+      "name": "FALCON Benchmark B1: zebra finch RA Neuropixels recordings during birdsong (DANDI:001046)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "3d7005b25607feff5d37e0df5eb2cac9957184f018daf01e3e4119b7c4b4c39a",
+      "summary": "The B1 dataset contains unsorted spike times, audio recordings, and audio spectrograms from a zebra finch songbird during natural vocal behavior. Neural activity was recorded usin…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001059",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001059.md",
+      "name": "NeuroTask - Key Grasp: A Benchmark Dataset for Multi-Task, -Session and -Subject Neural Analysis (DANDI:001059)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "f74c6ecacde8c8a59f7bd613f69b68facad08c7ad1cb55f6555701215beda43c",
+      "summary": "NeuroTask is a benchmark dataset designed to facilitate the development of accurate and efficient methods for analyzing multi-session, multi-task, and multi-subject neural data. N…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001084",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001084.md",
+      "name": "Targeted micro-fiber arrays for measuring and manipulating localized multi-scale neural dynamics over large, deep brain volumes during behavior (DANDI:001084)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "d95e53cf13f9a031ee80fa3f2149fcfde3fdbae8aeb71373730cbbe10ac2ae14",
+      "summary": "Neural population dynamics relevant to behavior vary over multiple spatial and temporal scales across three-dimensional volumes. Current optical approaches lack the spatial covera…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001169",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001169.md",
+      "name": "Distinct value computations support rapid sequential decisions (DANDI:001169)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "4aabb38c98eeb0357ad7b74d67d8bbaabd0f5ba0bff8847d294621c272a8f03b",
+      "summary": "The value of the environment determines animals’ motivational states and sets expectations for error-based learning. How are values computed? Reinforcement learning systems can st…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001180",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001180.md",
+      "name": "Striatal Adaptations to Chronic Levodopa Treatment in a Mouse Model of Parkinson’s Disease (DANDI:001180)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "daa3dc80b1a4a50873c6693f87fbb1fd29ea28e38d79e37275d4dc73c551b3fa",
+      "summary": "In this project, we studied how the responses to levodopa change over time in a mouse model of Parkinson’s Disease. We compared the behavioral response to levodopa over 4 weeks of…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001201",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001201.md",
+      "name": "LINK: Long-Term Intracortical Neural Activity and Kinematics (DANDI:001201)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "b24ce3b25cdd55f8a02e4d4603a3c7e3725d0a9e3601f593a453af32f2e95f18",
+      "summary": "This dataset contains 312 sessions of multiunit threshold crossings, spiking band power, and behavioral data from a macaque performing a self-paced finger movement task. These ses…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001203",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001203.md",
+      "name": "Data supporting \"Amygdalostriatal transition zone neurons encode sustained cue responses to guide defensive behaviors\" (Mills, et al, 2026) (DANDI:001203)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "5741a03a62cf03d7af4313447469d2ece04f27f59ff0914b5938241cdd56a58c",
+      "summary": "This dandiset includes electrophysiology data from Open Ephys and Neuropixels, as well as calcium imaging recordings collected with Miniscopes in the Amygdalostrial transition zon…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001250",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001250.md",
+      "name": "Spike sorting biases and information loss in a detailed cortical model (DANDI:001250)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "1ce5ac9cec058121a4c6863e262ee1beaa6928e87bda10d8098706506ca916ef",
+      "summary": "Dataset for the publication: \"Spike sorting biases and information loss in a detailed cortical model\" containing: - 1) Biophysical simulations of high-density extracellular record…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001260",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001260.md",
+      "name": "A Prefrontal Cortex Map based on Single Neuron Activity (DANDI:001260)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "5f2f9f9f4a8190a434eb96569e1e4aad418f677c1593edb07f09cb645ebcb707",
+      "summary": "Brain-wide high-density extracellular recordings (Neuropixels) in head-fixed mice during distinct passive listening and auditory behavioral tasks. About half of the recordings are…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001330",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001330.md",
+      "name": "MC_Cycle: macaque motor cortex spiking activity during cycling (DANDI:001330)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "2779af27d2f6f3b97b3df204da9926dd162f3b2d2441e943f5d3a34c29bcacd6",
+      "summary": "This dataset contains sorted spike times from neural recordings (two 96-electrode Utah arrays) in motor cortex (M1 and PMd) while a monkey performed a cycling task to navigate a v…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001336",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001336.md",
+      "name": "Neuromodulation in neural organoids with shell MEAs (DANDI:001336)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "e8dedeab6724d46c26167d23bd89ba0ca14aa43f6b32349160da15cccbb0d449",
+      "summary": "Neural organoids (NOs) have emerged as important tissue engineering models for brain sciences and biocomputing. Establishing reliable relationships between stimulation and recordi…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001372",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001372.md",
+      "name": "NIH BRAIN CONNECTS - LINC UM1 - Macaque Data (DANDI:001372)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "e44bcdc5dd46283db2d89885188546398f3bab85db21cfea5029770a4bb93620",
+      "summary": "The center for Large-scale Imaging of Neural Circuits (LINC) is funded by an NIH BRAIN Initiative CONNECTS UM1 comprehensive center award (PIs: Haber, Hillman, Yendiki). Its goal…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001449",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001449.md",
+      "name": "Opioid-neural-activity-map-Ishii.et.al.2026 (DANDI:001449)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "2adf278e48c4c596f667e4421699dcb59ecfd89c36cd5c6c6ec38a2db6f05504",
+      "summary": "A dataset for opioid administration and withdrawl in various drugs/conditions. Ishii et al., Neuron, 2026",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001535",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001535.md",
+      "name": "Sampling representational plasticity of simple imagined movements across days enables long-term neuroprosthetic control (DANDI:001535)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "52f60063965b7fc665199aa02c92f226de1f87db6ce10dccccc287494a90798c",
+      "summary": "Long-term electrocorticographic (ECoG) training data during contextual brain computer interface (BCI) control in a tetraplegic human participant. The data uploaded represent long-…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001538",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001538.md",
+      "name": "State-dependent modulation of spiny projection neurons controls levodopa-induced dyskinesia in a mouse model of Parkinson’s disease (DANDI:001538)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "5de3413ace6207c3c2b199911e090fb1a81f43007a7abf3b702382356d75dffc",
+      "summary": "This Dandiset contains raw and primary-processed data underlying the study “State-dependent modulation of striatal spiny projection neurons controls levodopa-induced dyskinesia in…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001613",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001613.md",
+      "name": "Large-scale human intracranial electrophysiology and eye-tracking recordings from naturalistic image and movie stimuli (DANDI:001613)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "78fc1c457f2cfe36f15847a654092593324d0b49772f6f4525c365609050a7e3",
+      "summary": "This dataset includes 50 recording sessions of intracranial EEG and simultaneous eyetracking from 46 individual patients. Implants consist of a total of 10,769 contacts predominan…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001636",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001636.md",
+      "name": "Pyramidal tract and corticostriatal neuron recordings in MPTP-treated macaque performing visuomotor tasks (DANDI:001636)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "4a13682356500f7e42f11947628f3bfea85b8cd168be94a92c889a3964e81993",
+      "summary": "Longitudinal single-unit electrophysiology recordings from the primary motor cortex of two rhesus macaque monkeys (Macaca mulatta), acquired both before and after induction of hem…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001638",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001638.md",
+      "name": "Micro-ECoG pseudoword speech repetition (DANDI:001638)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "63d339b2f9a58e717e5a334f245b9f65dd689adb4accb01fefcaefa97cf019a2",
+      "summary": "This enclosed data is collected using high-density, high channel-count micro-electrocorticography (micro-ECoG) neural recordings from awake neurosurgical patients in the operating…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001701",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001701.md",
+      "name": "Aery Jones et al (2026) Entorhinal cortex represents task-relevant remote locations independent of CA1 (DANDI:001701)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "9e97570eeb6b81d658b0895b6a20626ebf73df96c2af8e04daed503b71087649",
+      "summary": "This dataset contains Neuropixels recordings from medial entorhinal cortex and hippocampus while mice learned a spatial match-to-sample task. Data includes spike times, LFP from s…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001828",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001828.md",
+      "name": "Anxa1+ dopamine neuron vulnerability defines prodromal Parkinson's disease-like bradykinesia and procedural motor learning impairment (DANDI:001828)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "2140a5c95108ef643dc192a2caf77f8347ccb1406bd15489aa48b82545472cc0",
+      "summary": "This dataset holds behavioral video and fiber photometry recordings from a study of Anxa1-expressing dopamine neurons of the substantia nigra in mouse models of early Parkinson's…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001836",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001836.md",
+      "name": "Naturalistic behavior and self-generated neural activity predictive of self-correction (DANDI:001836)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "4ae82314bdb0dc9e70651515f484e30e131b4dbe2de634d0d24d904c121f7a34",
+      "summary": "Data for the paper \"Naturalistic behavior and self-generated neural activity predictive of self-correction\" by Shijie Gu, Chenyan Liu, Anna K. Gillespie, Rhino Nevers, Eric L. Den…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001845",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001845.md",
+      "name": "Cooperative Behavior in WT and Fmr1 Rat Dyads (DANDI:001845)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "b34cd68076dc40eea242651563dd3db884c7cd334d8d45fe4f4b9c632e2f2233",
+      "summary": "This Dandiset contains behavioral data from wild-type and Fmr1 knockout rat dyads performing a novel spatial cooperation task designed to investigate the behavioral strategies and…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001876",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001876.md",
+      "name": "Mesoscale two-photon voltage imaging of single Layer 5 somata and their corresponding apical dendrites in mouse visual cortex (DANDI:001876)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "710704da1266cd9dc295cd0159ba60e2f0f3380b7c69eae7fd14b7bc17e6b2e3",
+      "summary": "We are exporting the 12 dendritic recordings spanning lengths and imaging sampling rates from 4 mice expressing the voltage sensor JEDI3hyp. This dataset contains two-photon mesos…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001888",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001888.md",
+      "name": "EEG recordings from a Grin2b+/- rat model of GRIN2B neurodevelopmental disorder: absence seizures and sleep-wake abnormalities (DANDI:001888)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "bd5a7b502b1785ab57ac8e477f541a8ad497df0a08d02f044f8a8c2f8e50cecb",
+      "summary": "Chronic wireless EEG and EMG recordings from freely behaving Long-Evans rats carrying a heterozygous knockout of Grin2b (Grin2b+/-), the gene encoding the GluN2B subunit of N-meth…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001933",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001933.md",
+      "name": "Leucine-rich repeat kinase 2 impairs the release sites of Parkinson’s disease vulnerable dopamine axons (DANDI:001933)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "1d1d75bf1da332dd4f417ac0767c2b2149ec492a5b30de35a2fc714caaef0c5f",
+      "summary": "Parkinson’s disease (PD) is defined pathologically by loss of dopamine-producing neurons in the substantia nigra pars compacta (SNc). Yet synaptic dysfunction emerges much earlier…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-001955",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-001955.md",
+      "name": "Electrophysiology and fiber photometry of VTA-pontine circuits during backward locomotion (DANDI:001955)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "41a66e6e601ba44989314eb48544c28a9e32627f12f2622a25625f907aa859ca",
+      "summary": "Electrophysiology and fiber photometry datasets investigating ventral tegmental area (VTA) projections to pontine regions involved in locomotor control. This Dandiset supports the…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002013",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002013.md",
+      "name": "Microinvasive Probes for Monitoring Electrical and Chemical Neural Activity in Nonhuman Primates (DANDI:002013)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "722efcd81d762385c7b93c24da7e1fafc84bdc2b4041cc2de17f182256405d08",
+      "summary": "This dataset contains chronic neurochemical and electrophysiological recordings from the striatum of two adult female rhesus monkeys (Macaca mulatta; Monkey P and Monkey T), obtai…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002014",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002014.md",
+      "name": "Aseptic, semi-sealed cranial chamber implants for chronic multi-channel neurochemical and electrophysiological neural recording in nonhuman primates (DANDI:002014)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "0d3488722c160112430895b45ffa88c0aa8bd61e1d038da26acfaafea279de77",
+      "summary": "This dataset contains chronic neurochemical and electrophysiological recordings from the striatum of an adult female rhesus monkey (Macaca mulatta; Monkey T) implanted with an ase…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002018",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002018.md",
+      "name": "Human Neocortical Glutamatergic Neurons Revealed Through Multimodal Profiling (DANDI:002018)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "d255f392bc2e1315f96270f1091187ae4dc8a5a6b913346356b39893db28fb94",
+      "summary": "NWB2 files for the Patch-seq experiments in the Human Neocortical Glutamatergic Neurons Revealed Through Multimodal Profiling manuscript",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002028",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002028.md",
+      "name": "Extracellular recordings from the anesthetized lateral geniculate nucleus: natural and noise stimuli across contrast levels (DANDI:002028)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "d80371248b7bde46673a9d410480cacb3ffe9e4faa499c9c5ec1aa2814c2e080",
+      "summary": "Recordings from the lateral geniculate nucleus (LGN) during the presentation of a range of visual stimuli: natural movies, white-noise patterns and full-field flicker, each presen…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002030",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002030.md",
+      "name": "One-photon calcium imaging of dorsal CA1 with synchronized behaviour in mice freely exploring a circular open field (DANDI:002030)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "069b0da7a04fa5673bcd65c6086cc4d1cf36ab910a62e36f2ebb88e332b5744d",
+      "summary": "Calcium imaging of dorsal hippocampal CA1 in 13 adult C57BL/6J mice (5 female, 8 male) freely exploring a circular open-field arena (96 cm in diameter) with visual cues on the wal…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002034",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002034.md",
+      "name": "Locus coeruleus and pupil data supporting Thompson et al., 202 (DANDI:002034)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "ca593054b4ff50856a3a96de55ab3406914e9bf66236456c8f02661ed378343f",
+      "summary": "Cleaned, trial-delimited data for Thompson et al 2026 figure and stats regeneration.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002035",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002035.md",
+      "name": "Amyloid Pathology in the Central Auditory Pathway of 5XFAD Mice Appears First in Auditory Cortex (DANDI:002035)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "718c5b17a207ec3179a55c110e83ea6d33a1e569f32a64eb341d7bdbd9177c38",
+      "summary": "Raw widefield fluorescence images supporting: Weible AP, Wehr M (2022) Amyloid Pathology in the Central Auditory Pathway of 5XFAD Mice Appears First in Auditory Cortex. J Alzheime…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002042",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002042.md",
+      "name": "One photon calcium imaging videos to record motor cortical acitvity in a progressive mouse model of nigrostriatal degeneration (DANDI:002042)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "1f6d51df962e154aa6865d59c987727051506c505823ab6c8cfc1553cfef678e",
+      "summary": "this dandiset contains the calcium imaging videos recorded as follows: we used a progressive mouse model of nigrostriatal degeneration (i.e., MitoPark mice) to conduct longitudina…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002045",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002045.md",
+      "name": "Separating and combining motor memories with training order (DANDI:002045)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "04a2de82717d3b42a2d912e6b97919e416662b3e931ca88b8c463dfb2d379923",
+      "summary": "Data from \"Separating and combining motor memories with training order.\" Jae-Hyun Kim, Wei Nora Zhang, Nuo Li. Nat Neurosci 2026 Electrophysiology data from anterior lateral motor…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002047",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002047.md",
+      "name": "Hippocampal CA1 one-photon calcium imaging and pose-tracked behavior in wild-type and 5xFAD mice across four behavioral paradigms (DANDI:002047)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "6ff1a597470201ed1104245495cd65755c477944781dbd50032ff11fc7ae359d",
+      "summary": "We present a one-photon miniscope calcium-imaging dataset from dorsal hippocampal CA1 of mice (GCaMP6s, GRIN lens, UCLA Miniscope V4.4), comprising approximately 27,700 unique neu…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002050",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002050.md",
+      "name": "Shared and task-specific choice codes coexist across cortical populations (DANDI:002050)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "c679fd6d8558ba0d3d95c7af5606be814304ecc28a8aaf72c2369ff6a49cf5af",
+      "summary": "Two-photon calcium imaging of mouse parietal cortex during performance of multiple decision-making tasks in the same session (visual, audio, multisensory). 39 imaging sessions (GC…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002052",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002052.md",
+      "name": "Data for 'Associative coding of conditioned fear in the thalamic nucleus reuniens in rodents and humans' research paper (DANDI:002052)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "5ed88caa5f517ee5a99d5f18e6626fd1c349b93e42788aad7bc431b907b7b7d4",
+      "summary": "Fiber photometric and single-unit electrophysiological recording data from the thalamic nucleus reuniens in male and female Long-Evans rats. Recordings spanned multiple days, incl…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002056",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002056.md",
+      "name": "Calcium imaging of pyramidal cells and LFP recordings in layer 5 of mouse primary motor cortex (DANDI:002056)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "0397d88804166e38aa76d08e197f8c98fd9cc58505c82f061592c14e5e652ce0",
+      "summary": "This dataset contains 1-photon calcium imaging (UCLA miniscope, GCaMP6f) and local field potential recordings, both from layer 5 of the primary motor cortex (MOp5). Additionally,…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002058",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002058.md",
+      "name": "Development of calcium signaling in postsynaptic neurons of the medial nucleus of the trapezoid body in the mouse (DANDI:002058)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "3682f217919b38b5f44c1a13e56a3b8edfde4dfc2ad0e3e11d564ccf64e532b2",
+      "summary": "This dataset contains microscopy images, electrophysiological recordings, and associated metadata supporting the findings that calcium signaling mediated by various transmitter re…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002092",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002092.md",
+      "name": "'Theta-paced stimulation of the thalamic nucleus reuniens entrains mPFC-HPC oscillations and facilitates the acquisition of extinction memories' data (DANDI:002092)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "094e8b848e178b7dc112362ca18ac59a7fab73f5a537cc16879e3f2dde623281",
+      "summary": "This dataset contains electrophysiological recordings from the medial prefrontal cortex (both prelimbic and infralimbic cortices) and hippocampus (dorsal CA1 region) in adult Long…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002093",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002093.md",
+      "name": "Dataset of \"Synergistic afferent input and cholinergic neuromodulation can lead to ERK activation in rat olfactory bulb vasopressin cells\" (DANDI:002093)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "23be782dacaaa9b6bb359bd0fd653f7b54a200c79d000df26a67e3a016b638a5",
+      "summary": "Abstract Social discrimination in rats relies on vasopressin cells (VPCs), neurons intrinsic to the olfactory bulb (OB). Interaction with conspecifics in behaving rats increased t…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002095",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002095.md",
+      "name": "Striatal lateral inhibition regulates abnormal movements in a mouse model of levodopa-induced dyskinesia (DANDI:002095)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "5a6a3efdb0957f317f719bfab03bc605261ec0bfa579efd4239e2d6d1790633c",
+      "summary": "In this project, we investigated the effects of local versus systemic chemogenetic suppression of dopamine D2 receptor-expressing medium spiny neurons (D2-MSNs) on neuronal activi…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002096",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002096.md",
+      "name": "Disrupting translation in CA1 pyramidal cells blocks novelty-induced increases in population firing rate while preserving newly formed assemblies (DANDI:002096)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "2153f55dec3985bb590bd5901d5fc91b9548da78b1abca5ffdfe1a8ba1834888",
+      "summary": "Long-term memory requires the synthesis of plasticity-related proteins, but it remains unclear whether experience-dependent changes in hippocampal CA1 coding and spike-timing coor…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002098",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002098.md",
+      "name": "Non-human primate behavioral and eye-tracking data on learning from gains and losses (DANDI:002098)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "90f5dc60d2dba74dd1c6033cd280daaeb673829191d411ed824f2f1bc2b3ca9c",
+      "summary": "This dataset contains behavioral data underlying the following publications: Taswell, C. A., Costa, V. D., Murray, E. A., & Averbeck, B. B. (2018). Ventral striatum’s role in lear…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-electrophysiology-general"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002102",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002102.md",
+      "name": "Accuracy contour plots and impedance spectra of a SIROF ultramicroelectrode array for neural stimulation (DANDI:002102)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "4df0c60f2fd2411dfa8fcd4de7377d002d10fdbec1c459a2febd2ec544f2814e",
+      "summary": "This dataset contains electrochemical impedance spectroscopy (EIS) measurements used to construct accuracy contour plots, which define the usable impedance and frequency range of…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002133",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002133.md",
+      "name": "Olfactory-visual integration in Honeybee mushroom body output neurons (DANDI:002133)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "6cb2db9d6dfa84c9e762cf17f9159289a8ed8f98ec377cd381885c98b64220c6",
+      "summary": "Extracellular multi-unit recordings from Mushroom Body Output Neurons in honeybee foragers. Spike timings and firing rates of the MBON units with respect to 3 different light stim…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracortical-spiking"
+        }
+      ]
+    },
+    {
+      "id": "dataset-dandi-002134",
+      "type": "dataset",
+      "path": "datasets/dataset-dandi-002134.md",
+      "name": "Semilunar nucleus neurons are highly excitable and potentiated by group I mGluRs to drive descending excitation to the mouse MNTB (DANDI:002134)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "0e9b26b54327db2388ed56ef0f78fd52dc22323ea974bf960542177156b8a2c5",
+      "summary": "This dataset contains electrophysiological recordings, microscopy images, and associated metadata supporting the findings that neurons in SLN, a relay station between the auditory…",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-dandi-nwb-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-nwb"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-optical-neuro"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds000030",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds000030.md",
+      "name": "UCLA Consortium for Neuropsychiatric Phenomics LA5c Study (ds000030)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "25cfc313c59dfa8a4742facb85945c86b354812957f35739a00c3e26c1eeb6b8",
+      "summary": "Canonical OpenNeuro BIDS dataset ds000030 (v1.0.0). Modalities: mri. Subjects: 272; Files: 9010.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds000102",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds000102.md",
+      "name": "Flanker task (event-related) (ds000102)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "2855e8b04ac6d9b720650762bce3b42f30527ad21b35c9840230f5c26bd68b94",
+      "summary": "Canonical OpenNeuro BIDS dataset ds000102 (v00001). Modalities: mri. Subjects: 26; Files: 136.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds000113",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds000113.md",
+      "name": "Forrest Gump (ds000113)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "3450725a50944fd261ef6e4ab710b5f5dd473babd47e13e09994c66151de2974",
+      "summary": "Canonical OpenNeuro BIDS dataset ds000113 (v1.3.0). Modalities: mri. Subjects: 37; Files: 3991.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds000114",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds000114.md",
+      "name": "A test-retest fMRI dataset for motor, language and spatial attention functions. (ds000114)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "7840ed33199a9dc45f388c6919115f2a9096742afb3a15dd3b068a383f5e8075",
+      "summary": "Canonical OpenNeuro BIDS dataset ds000114 (v1.0.2). Modalities: mri. Subjects: 10; Files: 174.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds000117",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds000117.md",
+      "name": "Multisubject, multimodal face processing (ds000117)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "26862adb9312fb34e44e7d75a716115d1b79fa1c4a7f36e1500a723e839e0ca0",
+      "summary": "Canonical OpenNeuro BIDS dataset ds000117 (v2.0.0). Modalities: mri, meg. Subjects: 17; Files: 1157.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds000201",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds000201.md",
+      "name": "The Stockholm Sleepy Brain Study: Effects of Sleep Deprivation on Cognitive and Emotional Processing in Young and Old (ds000201)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "a9a1ae10cd320aeb4f4a1f233fc3ebec3c605925ebaca90a96ecbe36d2779799",
+      "summary": "Canonical OpenNeuro BIDS dataset ds000201 (v1.0.3). Modalities: mri. Subjects: 86; Files: 5315.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds000221",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds000221.md",
+      "name": "MPI-Leipzig_Mind-Brain-Body (ds000221)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "5b831bf7a1950be87b12aa230bbec3d44f263c409d00563eb754912555c373d8",
+      "summary": "Canonical OpenNeuro BIDS dataset ds000221 (v1.0.0). Modalities: mri. Subjects: 318; Files: 12040.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds000224",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds000224.md",
+      "name": "The Midnight Scan Club (MSC) dataset (ds000224)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "7636f8851b7adf28becba440fab4435c499f30307aad751190ca307edeedd5d3",
+      "summary": "Canonical OpenNeuro BIDS dataset ds000224 (v1.0.4). Modalities: mri. Subjects: 10; Files: 2189.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds000228",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds000228.md",
+      "name": "MRI data of 3-12 year old children and adults during viewing of a short animated film (ds000228)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "50868b9d24e452f3991060b539b3dd52d133445e052ad55e643103df2fe60338",
+      "summary": "Canonical OpenNeuro BIDS dataset ds000228 (v1.1.1). Modalities: mri. Subjects: 155; Files: 626.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds000244",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds000244.md",
+      "name": "Individual Brain Charting (ds000244)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "76f717071284e7db9376c79324d9a7c0daae84a5a2dcd6d6374f5a3c48ab092c",
+      "summary": "Canonical OpenNeuro BIDS dataset ds000244 (v1.0.0). Modalities: mri. Subjects: 12; Files: 3965.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds001226",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds001226.md",
+      "name": "BTC_preop (ds001226)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "8f361d9010b90bc8031b0b2f66fa37e95ca65dcee3b2344a5af0f8d3f4cf7c24",
+      "summary": "Canonical OpenNeuro BIDS dataset ds001226 (v5.0.1). Modalities: mri. Subjects: 36; Files: 436.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds001246",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds001246.md",
+      "name": "Generic Object Decoding (fMRI on ImageNet) (ds001246)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "76e05e15a8272267df039c21b22235f4b52dae84e9fd239620c2ab1107c4282b",
+      "summary": "Canonical OpenNeuro BIDS dataset ds001246 (v1.2.1). Modalities: mri. Subjects: 5; Files: 859.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds001499",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds001499.md",
+      "name": "BOLD5000 (ds001499)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "a2c4939fdc55c78a17160340a7ae4af24eebcf4fa0b71280df1b79cb2887f42c",
+      "summary": "Canonical OpenNeuro BIDS dataset ds001499 (v1.3.1). Modalities: mri. Subjects: 4; Files: 5994.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds001506",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds001506.md",
+      "name": "Deep Image Reconstruction (ds001506)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "20a277d98967434c785dd5a3f56c949d7f308930c3825af4c10d62fc20e0bacc",
+      "summary": "Canonical OpenNeuro BIDS dataset ds001506 (v1.3.2). Modalities: mri. Subjects: 3; Files: 1770.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds001787",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds001787.md",
+      "name": "EEG meditation study (ds001787)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "ddec8103fcfdc85ae3ed675999d31589f0bdec7849ab7c72cfb702ff8384535c",
+      "summary": "Canonical OpenNeuro BIDS dataset ds001787 (v1.1.1). Modalities: eeg. Subjects: 24; Files: 141.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds001894",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds001894.md",
+      "name": "Longitudinal Brain Correlates of Multisensory Lexical Processing in Children (ds001894)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "8d4bc403c816ed86733b631da7d9110df9e79af52ac0e88cfa09fbe88d5446bb",
+      "summary": "Canonical OpenNeuro BIDS dataset ds001894 (v1.4.2). Modalities: mri. Subjects: 188; Files: 5182.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds002336",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds002336.md",
+      "name": "A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP1 (ds002336)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "ddc90971ed6a365fda8941c1911c06fe3fa10412c47c0f4a31270ac170b6fb48",
+      "summary": "Canonical OpenNeuro BIDS dataset ds002336 (v2.0.2). Modalities: eeg, mri. Subjects: 10; Files: 325.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds002345",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds002345.md",
+      "name": "Narratives (ds002345)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "d813055ec9fa21ca6c18cf1ac22efee696053e4b5761e221959b4fcaa0f5e43f",
+      "summary": "Canonical OpenNeuro BIDS dataset ds002345 (v1.1.4). Modalities: mri. Subjects: 345; Files: 4164.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds002424",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds002424.md",
+      "name": "Working Memory and Reward in Children with and without Attention Deficit Hyperactivity Disorder (ADHD) (ds002424)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "5410bcf4c87c24b4f7e29e44f7693b348dce1eecad9ac8732814d3f48f8b228b",
+      "summary": "Canonical OpenNeuro BIDS dataset ds002424 (v1.2.0). Modalities: mri. Subjects: 79; Files: 1236.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds002680",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds002680.md",
+      "name": "Go-nogo categorization and detection task (ds002680)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "9f20ff772ae388eed33b3418b81aff168e7e613ee1ef384ea8adbbd45b6cd25f",
+      "summary": "Canonical OpenNeuro BIDS dataset ds002680 (v1.2.0). Modalities: eeg. Subjects: 14; Files: 4977.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds002685",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds002685.md",
+      "name": "IBC (ds002685)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "bcef2ec6a2f6194035921249c9697943fbfc28039f88f4f627f17b2d8d679880",
+      "summary": "Canonical OpenNeuro BIDS dataset ds002685 (v2.0.0). Modalities: mri. Subjects: 13; Files: 9155.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds002718",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds002718.md",
+      "name": "Face processing EEG dataset for EEGLAB (ds002718)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "c8da6ee6ca9d99a3cc1444bf747248c4eb503df90b836fc0d38b2fa0d75afb91",
+      "summary": "Canonical OpenNeuro BIDS dataset ds002718 (v1.1.0). Modalities: eeg, mri. Subjects: 18; Files: 133.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds002748",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds002748.md",
+      "name": "Resting state with closed eyes for patients with depression and healthy participants (ds002748)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "1811f3a0c0b5c91511afe32644c2e21521ebae0dc2f60a511342b25232064bb7",
+      "summary": "Canonical OpenNeuro BIDS dataset ds002748 (v1.0.5). Modalities: mri. Subjects: 72; Files: 150.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds002778",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds002778.md",
+      "name": "UC San Diego Resting State EEG Data from Patients with Parkinson's Disease (ds002778)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "c534f9afbd2240d1df5f7bcb8bef3140a1d121eda3a59e11658b3f83ad5f5cc6",
+      "summary": "Canonical OpenNeuro BIDS dataset ds002778 (v1.0.5). Modalities: eeg. Subjects: 31; Files: 328.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds002785",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds002785.md",
+      "name": "AOMIC-PIOP1 (ds002785)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "0a44ea35d5638522b09c5cd5eb1a925c8c40f223b3ab234d6c7afaed7fd754fa",
+      "summary": "Canonical OpenNeuro BIDS dataset ds002785 (v2.0.0). Modalities: mri. Subjects: 216; Files: 7108.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds002799",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds002799.md",
+      "name": "Human es-fMRI Resource: Concurrent deep-brain stimulation and whole-brain functional MRI (ds002799)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "9a6c27d4a7b51f4c7fefe9a73df79d748ad2ed46fced6b15761dbb182c9228b0",
+      "summary": "Canonical OpenNeuro BIDS dataset ds002799 (v1.0.4). Modalities: mri, ieeg. Subjects: 26; Files: 1103.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds002837",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds002837.md",
+      "name": "Naturalistic Neuroimaging Database (ds002837)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "c3abc3804e2ff1d26779afaf9034f8905d89717548da16f507b5a7c469485d16",
+      "summary": "Canonical OpenNeuro BIDS dataset ds002837 (v2.0.0). Modalities: mri. Subjects: 86; Files: 887.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds002843",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds002843.md",
+      "name": "Cognitive Training (ds002843)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "d1bb9777f19d26a3519f5915411baa88e0a01f96d28c85b11500222481b3da48",
+      "summary": "Canonical OpenNeuro BIDS dataset ds002843 (v1.0.1). Modalities: mri. Subjects: 166; Files: 7533.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003020",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003020.md",
+      "name": "An fMRI dataset during a passive natural language listening task (ds003020)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "c233c271eeea504ba1be03b71d22aba6a9c1f9855a67f0966b17707efc11ffa8",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003020 (v4.0.0). Modalities: mri. Subjects: 10; Files: 1033.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003029",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003029.md",
+      "name": "Epilepsy-iEEG-Multicenter-Dataset (ds003029)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "e85f0bf6055a8a4ddcdec9d0b257d022e9b854fea9371ffdbe533c510d91fe3d",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003029 (v1.0.7). Modalities: ieeg. Subjects: 35; Files: 679.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003097",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003097.md",
+      "name": "AOMIC-ID1000 (ds003097)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "3396545d0bbb5ad088b8312cad09351f68ebbf8b3c7037e05597837fabffdb34",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003097 (v1.2.1). Modalities: mri. Subjects: 928; Files: 14355.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003478",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003478.md",
+      "name": "EEG: Depression rest (ds003478)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "c6707aada65b928f7eda5a3f36828f6787e49aa547b367810b6f02c44c8f3b65",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003478 (v1.1.0). Modalities: eeg. Subjects: 122; Files: 1959.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003487",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003487.md",
+      "name": "Differential contributions of ventral striatum subregions in the motivational and hedonic components of the affective response to reward (ds003487)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "180328f082c97b74db53362cae4201e82d4f72baa298eeafce9be52e6fad3df5",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003487 (v2.0.0). Modalities: mri. Subjects: 24; Files: 465.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003498",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003498.md",
+      "name": "interictal iEEG during slow-wave sleep with HFO markings (ds003498)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "bcd33784dcab5ac4caf8618d9b7fff3990577cbd5f6f41575bbf8514e20905e3",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003498 (v1.1.1). Modalities: ieeg. Subjects: 20; Files: 2335.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003592",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003592.md",
+      "name": "Neurocognitive aging data release with behavioral, structural, and multi-echo functional MRI measures (ds003592)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "516de99f7a2211adc8b7c2abb18c86acd48a6021032f0f2d48b1030c77c3deca",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003592 (v1.0.13). Modalities: mri. Subjects: 301; Files: 5643.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003604",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003604.md",
+      "name": "A longitudinal neuroimaging dataset on language processing in children ages 5, 7, and 9 years old (ds003604)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "fc64c2e7a487e4723e807d819e1ed727cfb25149a02cdb40d27ce93fa0624a5b",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003604 (v1.0.7). Modalities: mri. Subjects: 322; Files: 16634.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003620",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003620.md",
+      "name": "Runabout: A mobile EEG study of auditory oddball processing in laboratory and real-world conditions (ds003620)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "233278a9e6db39a85839e0530fd880cbacf900ea1e5b1648bfe2cd62a8e2577e",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003620 (v1.1.1). Modalities: eeg. Subjects: 44; Files: 370.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003626",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003626.md",
+      "name": "Inner Speech (ds003626)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "6dde379f1475940f3d68fd606b0e41fee1a7565cb5d331f64ff7bfc824125a34",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003626 (v2.1.2). Modalities: eeg. Subjects: 10; Files: 33.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003633",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003633.md",
+      "name": "ForrestGump-MEG (ds003633)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "fc740cd5b672913a245c8ac8296ebd62afd365cbe42030acc0ce7f37788c2738",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003633 (v1.0.4). Modalities: meg, mri. Subjects: 11; Files: 2298.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003639",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003639.md",
+      "name": "In-scanner head motion and structural covariance networks (ds003639)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "57115df0e6270adfd0bd1db202cd54d4b8f71d7c60e3abd0d1e24006443dc436",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003639 (v1.0.0). Modalities: mri. Subjects: 29; Files: 121.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003642",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003642.md",
+      "name": "CEREBRUM-7T: Fast and Fully-volumetric Brain Segmentation of 7 Tesla MR Volumes (ds003642)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "67fbb39b175dc85f4fcfd5e88548c513b4957329485a33e39e4488146ac7deb9",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003642 (v1.1.0). Modalities: mri. Subjects: 3; Files: 9.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003643",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003643.md",
+      "name": "Le Petit Prince: A multilingual fMRI corpus using ecological stimuli (ds003643)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "6e3065c6661fe562e4aa0f1f17fd708d0b88de5ec9bd2c3722d6f26fe396a019",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003643 (v2.0.7). Modalities: mri. Subjects: 112; Files: 6211.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003645",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003645.md",
+      "name": "Face processing MEEG dataset with HED annotation (ds003645)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "87841bc3e35c6e62b3d9844ef6d29dcc102c80c62182b40c358dd2d5d7ae9b64",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003645 (v2.1.0). Modalities: eeg, meg, mri, beh. Subjects: 19; Files: 800.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003647",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003647.md",
+      "name": "Deciphering the scopolamine rat model by preclinical functional MRI (ds003647)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "f697a753f04eef0c86c4472d10ae2e451cd4b5b99b880ce549814f093a306e96",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003647 (v1.0.0). Modalities: mri. Subjects: 34; Files: 1021.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003655",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003655.md",
+      "name": "VerbalWorkingMemory (ds003655)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "072af3decebbcd17ed0c5376b3d154c27bebcebaaf56cde376c7fe9e127c9ef2",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003655 (v1.0.2). Modalities: eeg. Subjects: 156; Files: 1253.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003688",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003688.md",
+      "name": "Open multimodal iEEG-fMRI dataset from naturalistic stimulation with a short audiovisual film (ds003688)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "c84ed7f9412b9f0952aa9056ecba703381097ee328b771c04238ed96dea13d08",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003688 (v1.0.7). Modalities: ieeg, mri. Subjects: 63; Files: 1355.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003751",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003751.md",
+      "name": "Dataset on Emotion with Naturalistic Stimuli (DENS) (ds003751)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "4fbf8d87847ab5de485e1439410fe6355fd66ab57c99f4b136cc7394dbf3f985",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003751 (v1.0.6). Modalities: eeg. Subjects: 40; Files: 200.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003768",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003768.md",
+      "name": "Simultaneous EEG and fMRI signals during sleep from humans (ds003768)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "b833a0c7bbd4823548dc9bc5e6e866dd6cdeedcc3aae389659eb6bf0bc92c47e",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003768 (v1.0.13). Modalities: eeg, mri. Subjects: 33; Files: 1346.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003774",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003774.md",
+      "name": "Music Listening- Genre EEG dataset (MUSIN-G) (ds003774)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "58211625945100f248cfac1b30038a018c15952071552d11db0bee14d9c12c3c",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003774 (v1.0.2). Modalities: eeg. Subjects: 20; Files: 1685.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003775",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003775.md",
+      "name": "SRM Resting-state EEG (ds003775)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "889eb054bcf95bc5d6a1b99f12c7e0a4e68fe547186217f44bb1d3857a9c1888",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003775 (v1.2.1). Modalities: eeg. Subjects: 111; Files: 617.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds003949",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds003949.md",
+      "name": "Lausanne_TOF-MRA_Aneurysm_Cohort (ds003949)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "08a569e514500c11aca2f48c612ef086aaeeff1b554d0991cff255f9c0423859",
+      "summary": "Canonical OpenNeuro BIDS dataset ds003949 (v1.0.1). Modalities: mri. Subjects: 284; Files: 1189.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds004100",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds004100.md",
+      "name": "HUP iEEG Epilepsy Dataset (ds004100)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "fd5c436565ca52a5c8a10d698d9340b2f47665b7cf9b834544f57b6229a1e770",
+      "summary": "Canonical OpenNeuro BIDS dataset ds004100 (v1.1.3). Modalities: ieeg. Subjects: 57; Files: 1341.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds004148",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds004148.md",
+      "name": "A test-retest resting and cognitive state EEG dataset (ds004148)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "66db4168242bd1a060bc4395f8a55d0c9ce4afca17699d9807de05eb37b0e4cd",
+      "summary": "Canonical OpenNeuro BIDS dataset ds004148 (v1.0.1). Modalities: eeg. Subjects: 60; Files: 5585.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds004194",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds004194.md",
+      "name": "Visual ECoG dataset (ds004194)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "80e9f4017cfebc02f91ceb8ced6b7c09a5ddace9038941a83082573bab3190e7",
+      "summary": "Canonical OpenNeuro BIDS dataset ds004194 (v3.0.0). Modalities: ieeg, mri. Subjects: 14; Files: 1359.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds004196",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds004196.md",
+      "name": "Bimodal dataset on Inner speech (ds004196)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "bc32d669470367aba779844f99dab23af2240ac329b08c5c49ec314f01f0edb7",
+      "summary": "Canonical OpenNeuro BIDS dataset ds004196 (v2.0.2). Modalities: mri, eeg. Subjects: 4; Files: 109.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds004199",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds004199.md",
+      "name": "An open presurgery MRI dataset of people with epilepsy and focal cortical dysplasia type II (ds004199)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "e6478e5080c91cc594511ab3bb460fdf7c2037c58f51ac76122d0e8789020720",
+      "summary": "Canonical OpenNeuro BIDS dataset ds004199 (v1.0.6). Modalities: mri. Subjects: 170; Files: 685.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds004504",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds004504.md",
+      "name": "A dataset of EEG recordings from: Alzheimer's disease, Frontotemporal dementia and Healthy subjects (ds004504)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "c3b068332aaaac216cce0f4a2e26098e775d723c926add4d001f923f5ee53249",
+      "summary": "Canonical OpenNeuro BIDS dataset ds004504 (v1.0.9). Modalities: eeg. Subjects: 88; Files: 269.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds004703",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds004703.md",
+      "name": "sEEG Passive listening to natural speech (ds004703)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "24d30898f11d0931fd8cb1f6ddf03eac8f5e2dd34fa635394b19e2160f0735c2",
+      "summary": "Canonical OpenNeuro BIDS dataset ds004703 (v1.1.0). Modalities: ieeg. Subjects: 10; Files: 325.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds004789",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds004789.md",
+      "name": "Delayed Free Recall of Word Lists (ds004789)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "0c4f628eddc2626d3629ca3a205fce2dbe94301278684aa782c93aa4ebb92185",
+      "summary": "Canonical OpenNeuro BIDS dataset ds004789 (v3.1.0). Modalities: ieeg. Subjects: 280; Files: 7425.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds004796",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds004796.md",
+      "name": "A Polish Electroencephalography, Alzheimer’s Risk-genes, Lifestyle and Neuroimaging (PEARL-Neuro) Database (ds004796)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "0e9369ab46af8e3954acc33c169370ba1d8e839fa16f03a6298d2f05190119fc",
+      "summary": "Canonical OpenNeuro BIDS dataset ds004796 (v1.1.0). Modalities: mri, eeg. Subjects: 79; Files: 2056.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds004798",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds004798.md",
+      "name": "fMRI data for: Multimodal single-neuron, intracranial EEG, and fMRI brain responses during movie watching in human patients (ds004798)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "03ab85cd221ea645b5b8c01cc70eeaf42843e7cd858f7f8d4e2e7239c7ae6b92",
+      "summary": "Canonical OpenNeuro BIDS dataset ds004798 (v1.0.5). Modalities: mri. Subjects: 15; Files: 397.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds004856",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds004856.md",
+      "name": "The Dallas Lifespan Brain Study (ds004856)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "17a33ccd11fb8e59b560bd23c86ec82245b06ac6d0db94d7702b40372dcc6271",
+      "summary": "Canonical OpenNeuro BIDS dataset ds004856 (v1.3.0). Modalities: mri, pet. Subjects: 464; Files: 28098.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds004884",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds004884.md",
+      "name": "Aphasia Recovery Cohort (ARC) Dataset (ds004884)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "d34ba525c54b39e74027c6b07115231ab411c3a57911d774a68a5edc1a626271",
+      "summary": "Canonical OpenNeuro BIDS dataset ds004884 (v1.0.2). Modalities: mri. Subjects: 230; Files: 14058.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds004902",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds004902.md",
+      "name": "A Resting-state EEG Dataset for Sleep Deprivation (ds004902)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "1f32e39790aa50f7f4e2f8bde9d63eafb9f656ecad1fab874e02f31167496f65",
+      "summary": "Canonical OpenNeuro BIDS dataset ds004902 (v1.0.8). Modalities: eeg, beh. Subjects: 71; Files: 1228.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds004998",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds004998.md",
+      "name": "Exploring the electrophysiology of Parkinson's disease - magnetoencephalography combined with deep brain recordings from the subthalamic nucleus. (ds004998)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "99d1a3e6e3d1688f56ecdf7751b3b7cc9d88f64e98a2d04c75dc1e1b6ecc05fc",
+      "summary": "Canonical OpenNeuro BIDS dataset ds004998 (v1.2.2). Modalities: meg. Subjects: 20; Files: 576.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds005237",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds005237.md",
+      "name": "Transdiagnostic Connectome Project (ds005237)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "dc96bf2ab336e86be35cab03d6543f70ba989c7dca2576ddff6da84472c15717",
+      "summary": "Canonical OpenNeuro BIDS dataset ds005237 (v1.1.3). Modalities: mri. Subjects: 241; Files: 6530.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds005366",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds005366.md",
+      "name": "Large-scale fMRI dataset for the design of motor-based Brain-Computer Interfaces (ds005366)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "1cfd974d170633ba2ba364dc27d247fbade888766fe2b08df7fa4254789a4229",
+      "summary": "Canonical OpenNeuro BIDS dataset ds005366 (v2.0.0). Modalities: mri. Subjects: 155; Files: 1971.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds005398",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds005398.md",
+      "name": "Open iEEG Dataset (Pediatric iEEG, Wayne State University and UCLA) (ds005398)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "59dc7f642e180b8e01b6d44369f358fb8d9efb430175255a4618af166f3c80a7",
+      "summary": "Canonical OpenNeuro BIDS dataset ds005398 (v1.1.3). Modalities: ieeg. Subjects: 185; Files: 1301.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds005574",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds005574.md",
+      "name": "The \"Podcast\" ECoG dataset (ds005574)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "ac2271205988cedf3609576eae73932634c3d4a22860cc270786c22bdafa6eda",
+      "summary": "Canonical OpenNeuro BIDS dataset ds005574 (v1.0.3). Modalities: ieeg, mri. Subjects: 9; Files: 78.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds005752",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds005752.md",
+      "name": "The NIMH Healthy Research Volunteer Dataset (ds005752)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "826d3aca7f40fa785fa2fa7d9dca85eeb4b12e9ea13347cd25f6e44adcd13c80",
+      "summary": "Canonical OpenNeuro BIDS dataset ds005752 (v2.1.0). Modalities: mri, meg. Subjects: 251; Files: 12324.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds005873",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds005873.md",
+      "name": "SeizeIT2 (ds005873)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "531359f26b8bd9e3bb3c6a0b21200632e62130dc7df4eeda122e5bc31cd1d2c3",
+      "summary": "Canonical OpenNeuro BIDS dataset ds005873 (v1.1.0). Modalities: eeg. Subjects: 125; Files: 8556.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-scalp-meeg"
+        }
+      ]
+    },
+    {
+      "id": "dataset-openneuro-ds006914",
+      "type": "dataset",
+      "path": "datasets/dataset-openneuro-ds006914.md",
+      "name": "Visual Naming EC (ds006914)",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "c9b400ff2dca291a0b3a4942979e3c2958a2ad117b2d2bfcf6b4ddc05320ed2c",
+      "summary": "Canonical OpenNeuro BIDS dataset ds006914 (v1.0.4). Modalities: ieeg. Subjects: 110; Files: 1770.",
+      "edges": [
+        {
+          "type": "produced-by",
+          "target": "method-openneuro-bids-archive"
+        },
+        {
+          "type": "conforms-to",
+          "target": "standard-bids"
+        },
+        {
+          "type": "acquired-with",
+          "target": "instrument-intracranial-ieeg"
+        }
+      ]
+    },
+    {
+      "id": "program-open-neural-discovery-commons",
+      "type": "program",
+      "path": "index.md",
+      "name": "Open Neural Discovery Commons",
+      "status": "active",
+      "subtype": "initiative",
+      "modified": "2026-12-11T17:04:55Z",
+      "provenance-hash": "f466ddec611ca6d5d84b9366d41c38d8fd1ccd80feede2716667a14f8b67619b",
+      "summary": "Research-object knowledge base initialized with Glimmer v0.8.0.",
+      "edges": [
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000003"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000019"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000041"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000044"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000055"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000056"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000059"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000067"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000070"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000121"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000127"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000128"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000130"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000147"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000213"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000218"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000252"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000397"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000401"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000404"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000469"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000473"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000552"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000559"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000568"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000571"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000578"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000620"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000623"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000628"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000678"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000688"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000718"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000939"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000941"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000953"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000954"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000959"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-000986"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001038"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001046"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001059"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001084"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001169"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001180"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001201"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001203"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001250"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001260"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001330"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001336"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001372"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001449"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001535"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001538"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001613"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001636"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001638"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001701"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001828"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001836"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001845"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001876"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001888"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001933"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-001955"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002013"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002014"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002018"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002028"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002030"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002034"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002035"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002042"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002045"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002047"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002050"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002052"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002056"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002058"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002092"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002093"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002095"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002096"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002098"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002102"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002133"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-dandi-002134"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds000030"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds000102"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds000113"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds000114"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds000117"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds000201"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds000221"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds000224"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds000228"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds000244"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds001226"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds001246"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds001499"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds001506"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds001787"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds001894"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds002336"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds002345"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds002424"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds002680"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds002685"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds002718"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds002748"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds002778"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds002785"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds002799"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds002837"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds002843"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003020"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003029"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003097"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003478"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003487"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003498"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003592"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003604"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003620"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003626"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003633"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003639"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003642"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003643"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003645"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003647"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003655"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003688"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003751"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003768"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003774"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003775"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds003949"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds004100"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds004148"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds004194"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds004196"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds004199"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds004504"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds004703"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds004789"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds004796"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds004798"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds004856"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds004884"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds004902"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds004998"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds005237"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds005366"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds005398"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds005574"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds005752"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds005873"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-openneuro-ds006914"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-abide1-pcp-cc400"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-adhd200-cpac-fmriprep"
+        },
+        {
+          "type": "includes-dataset",
+          "target": "dataset-ads-enclave-policy-anchor"
+        }
+      ]
+    },
+    {
+      "id": "instrument-electrophysiology-general",
+      "type": "instrument",
+      "path": "instruments/instrument-electrophysiology-general.md",
+      "name": "General Electrophysiology & Neural Recording",
+      "subtype": "device",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "bd59a1de3c58a4cfabce89d891d687fa4d9d7f725052a1969694e0559c4ee795",
+      "summary": "Multi-modal neurophysiological acquisition instrument.",
+      "edges": []
+    },
+    {
+      "id": "instrument-intracortical-spiking",
+      "type": "instrument",
+      "path": "instruments/instrument-intracortical-spiking.md",
+      "name": "Intracortical Microelectrode Arrays (Utah Array / MEA / Neuropixels)",
+      "subtype": "device",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "51226199380d2b3cb326e656afa004df0b0cc2a04356fbaca35dac8649f4e13a",
+      "summary": "High-density penetrating microelectrode arrays and silicon probes recording single-unit spiking and LFP.",
+      "edges": []
+    },
+    {
+      "id": "instrument-intracranial-ieeg",
+      "type": "instrument",
+      "path": "instruments/instrument-intracranial-ieeg.md",
+      "name": "Intracranial Electrophysiology (ECoG / sEEG / DBS)",
+      "subtype": "device",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "f5ef76dcfd8e508dc3deea08bc59b2758bb0406263d54393008214443c7903fe",
+      "summary": "Cortical surface electrocorticography (ECoG), stereo-EEG (sEEG), and deep-brain recording leads.",
+      "edges": []
+    },
+    {
+      "id": "instrument-mri-fmri",
+      "type": "instrument",
+      "path": "instruments/instrument-mri-fmri.md",
+      "name": "Magnetic Resonance Imaging (fMRI / sMRI / dMRI)",
+      "subtype": "scanner",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "4dba15886d3466409b62c940ab6b6aeb573d6b5aefc01e412362c404793ab388",
+      "summary": "Whole-brain functional, structural, and diffusion MRI acquisition systems.",
+      "edges": []
+    },
+    {
+      "id": "instrument-optical-neuro",
+      "type": "instrument",
+      "path": "instruments/instrument-optical-neuro.md",
+      "name": "Optical Neurophysiology (Calcium Imaging / fNIRS / Microscopy)",
+      "subtype": "device",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "aa40c28e98ce645f1fe0945455c7ab736115a54228cb2979b91197e051fcab78",
+      "summary": "Two-photon/one-photon optical physiology, fNIRS, and high-resolution microscopy systems.",
+      "edges": []
+    },
+    {
+      "id": "instrument-scalp-meeg",
+      "type": "instrument",
+      "path": "instruments/instrument-scalp-meeg.md",
+      "name": "Non-Invasive Electrophysiology (EEG / MEG)",
+      "subtype": "device",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "3becdf2d5adcbb50d81dc23e721686f830d7307ac3917044de950b9277cc612e",
+      "summary": "Scalp electroencephalography (EEG) and magnetoencephalography (MEG) recording arrays.",
+      "edges": []
+    },
+    {
+      "id": "method-dandi-nwb-archive",
+      "type": "method",
+      "path": "methods/method-dandi-nwb-archive.md",
+      "name": "DANDI Archive Canonical NWB/DataLad Publication",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "8b340888565f82b1585003ca1b2a68f7f03aea7ef1a94be4c768da64e35134f2",
+      "summary": "Canonical NWB dandiset publication and DataLad/git-annex versioning via DANDI Archive.",
+      "edges": []
+    },
+    {
+      "id": "method-openneuro-bids-archive",
+      "type": "method",
+      "path": "methods/method-openneuro-bids-archive.md",
+      "name": "OpenNeuro Canonical BIDS/DataLad Publication",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "3cfb0447b1e1de99a0e03a522db3f45562465ef0b28da49d28e2ea35f5719079",
+      "summary": "Canonical BIDS dataset publication and DataLad/git-annex versioning via OpenNeuro.",
+      "edges": []
+    },
+    {
+      "id": "standard-bids",
+      "type": "standard",
+      "path": "standards/standard-bids.md",
+      "name": "Brain Imaging Data Structure (BIDS)",
+      "subtype": "spec",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "eff958ec1d22916f82c05bcf1ffe6adf20c5cc44a6e24acc141fa33379f4bd71",
+      "summary": "Community standard for organizing and describing neuroimaging and behavioral datasets.",
+      "edges": []
+    },
+    {
+      "id": "standard-nwb",
+      "type": "standard",
+      "path": "standards/standard-nwb.md",
+      "name": "Neurodata Without Borders (NWB)",
+      "subtype": "spec",
+      "modified": "2026-12-11T17:04:35Z",
+      "provenance-hash": "f5453ac327b2ff3154a654c0b9743b8fde661a5905ecb7a9300716a8f4109367",
+      "summary": "Data standard for neurophysiology (intracortical spiking, LFP, ECoG, sEEG, optical physiology).",
+      "edges": []
+    }
+  ]
+}

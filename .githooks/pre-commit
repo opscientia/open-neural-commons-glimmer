@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+set -eu
+glimmer sync research-program --check
+glimmer doctor research-program
