@@ -3,9 +3,25 @@
   "dataset-name": "Open Neural Discovery Commons",
   "created": "2026-12-11T17:04:20Z",
   "root-node": "program-open-neural-discovery-commons",
-  "generated-at": "2026-12-11T17:04:56Z",
-  "node-count": 174,
+  "generated-at": "2026-12-11T17:44:42Z",
+  "node-count": 180,
   "nodes": [
+    {
+      "id": "concept-epistemically-bounded-autonomous-discovery",
+      "type": "concept",
+      "path": "concepts/concept-epistemically-bounded-autonomous-discovery.md",
+      "name": "Epistemically Bounded Frontier-Model-Agnostic Autonomous Discovery",
+      "subtype": "hypothesis",
+      "modified": "2026-12-11T17:44:42Z",
+      "provenance-hash": "c43ff4dbb5dc96b5da4b438298e19270a685767ca958050e38933be85ffa957f",
+      "summary": "A typed research-object graph over DataLad and federated compute markets eliminates cross-vendor handoff bloat, hallucinations, and autonomous p-hacking.",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        }
+      ]
+    },
     {
       "id": "dataset-abide1-pcp-cc400",
       "type": "dataset",
@@ -3840,6 +3856,82 @@
       ]
     },
     {
+      "id": "derivative-autonomous-discovery-exp1-4",
+      "type": "derivative",
+      "path": "derivatives/derivative-autonomous-discovery-exp1-4.md",
+      "name": "Autonomous Discovery Exp 1-4 Aggregate Summary",
+      "status": "active",
+      "modified": "2026-12-11T17:44:22Z",
+      "provenance-hash": "5a2fc6d96203bffad883f3c3ef8ebe2a6a9880ac697330d7072d9c569dcdcb0f",
+      "summary": "- **Artifact:** `analysis/autonomous_discovery_exp1_4_summary.json` (`sha256:d418bdc8b3b2b040b6b610338ed9aeb5c28de284c1292a7d3bec4c9a821ff0f3`)",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        },
+        {
+          "type": "produced-by",
+          "target": "method-cross-vendor-autonomous-bench"
+        },
+        {
+          "type": "supports-experiment",
+          "target": "experiment-epistemically-bounded-autonomous-discovery"
+        }
+      ]
+    },
+    {
+      "id": "experiment-epistemically-bounded-autonomous-discovery",
+      "type": "experiment",
+      "path": "experiments/experiment-epistemically-bounded-autonomous-discovery.md",
+      "name": "Cross-Vendor Autonomous Discovery Evaluation (Exp 1-4)",
+      "status": "executed",
+      "modified": "2026-12-11T17:44:22Z",
+      "provenance-hash": "60132458729f867b332b30a6235bb240c8866455b9da737bb951b7bc6b274a7d",
+      "summary": "Evaluates Raw Repo vs DataLad-Only vs Glimmer+DataLad+AEX across Gemini 3 Flash, Claude Sonnet 4.6, and OpenAI Codex.",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        },
+        {
+          "type": "addresses-concept",
+          "target": "concept-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "analyzed-by",
+          "target": "method-cross-vendor-autonomous-bench"
+        }
+      ]
+    },
+    {
+      "id": "finding-epistemically-bounded-autonomous-discovery",
+      "type": "finding",
+      "path": "findings/finding-epistemically-bounded-autonomous-discovery.md",
+      "name": "Glimmer + DataLad + AEX Eliminates Cross-Vendor Drift, Context Bloat, and Autonomous p-Hacking",
+      "status": "verified",
+      "modified": "2026-12-11T17:44:42Z",
+      "provenance-hash": "f31c6296fb5726a9997fe64cacbe6c48c11442ce47c0ce1fe8f977b6b2a83c4c",
+      "summary": "Across 84 live calls spanning Gemini 3 Flash, Claude Sonnet 4.6, and OpenAI Codex, Glimmer+DataLad+AEX achieved 100% task accuracy (18/18), 17.9x prompt compression, 12.3x lower d…",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        },
+        {
+          "type": "supports",
+          "target": "concept-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "based-on",
+          "target": "derivative-autonomous-discovery-exp1-4"
+        },
+        {
+          "type": "based-on",
+          "target": "experiment-epistemically-bounded-autonomous-discovery"
+        }
+      ]
+    },
+    {
       "id": "program-open-neural-discovery-commons",
       "type": "program",
       "path": "index.md",
@@ -4571,6 +4663,21 @@
       "edges": []
     },
     {
+      "id": "method-cross-vendor-autonomous-bench",
+      "type": "method",
+      "path": "methods/method-cross-vendor-autonomous-bench.md",
+      "name": "Cross-Vendor Autonomous Discovery Benchmark Harness (Exp 1-4)",
+      "modified": "2026-12-11T17:44:22Z",
+      "provenance-hash": "49d99d660842fd1f25f12b933500ff4c12a295fe34db955731eb603876bf0be4",
+      "summary": "84 live frontier LLM calls across Google Gemini 3 Flash (human.tech TAP), Anthropic Claude Sonnet 4.6, and OpenAI Codex, plus 500-campaign Monte Carlo FDR study and 61.75 TB zero-…",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        }
+      ]
+    },
+    {
       "id": "method-dandi-nwb-archive",
       "type": "method",
       "path": "methods/method-dandi-nwb-archive.md",
@@ -4589,6 +4696,46 @@
       "provenance-hash": "3cfb0447b1e1de99a0e03a522db3f45562465ef0b28da49d28e2ea35f5719079",
       "summary": "Canonical BIDS dataset publication and DataLad/git-annex versioning via OpenNeuro.",
       "edges": []
+    },
+    {
+      "id": "run-autonomous-discovery-exp1-4",
+      "type": "run-record",
+      "path": "run-records/run-autonomous-discovery-exp1-4.md",
+      "name": "Execute Cross-Vendor Autonomous Discovery Benchmark (Exp 1-4)",
+      "status": "executed",
+      "modified": "2026-12-11T17:44:42Z",
+      "provenance-hash": "fe8620a6a6124388de20b137852687aaaca380d9505a8518168c4e185bb3d936",
+      "summary": "- **Script SHA-256:** `717eca6b4f5b1954093adde5e4153e5158247a24f78f630009de23365171f334`",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        },
+        {
+          "type": "reruns",
+          "target": "method-cross-vendor-autonomous-bench"
+        },
+        {
+          "type": "consumes",
+          "target": "dataset-abide1-pcp-cc400"
+        },
+        {
+          "type": "consumes",
+          "target": "dataset-adhd200-cpac-fmriprep"
+        },
+        {
+          "type": "consumes",
+          "target": "dataset-ads-enclave-policy-anchor"
+        },
+        {
+          "type": "regenerates",
+          "target": "derivative-autonomous-discovery-exp1-4"
+        },
+        {
+          "type": "supports-experiment",
+          "target": "experiment-epistemically-bounded-autonomous-discovery"
+        }
+      ]
     },
     {
       "id": "standard-bids",
