@@ -3,8 +3,8 @@
   "dataset-name": "Open Neural Discovery Commons",
   "created": "2026-12-11T17:04:20Z",
   "root-node": "program-open-neural-discovery-commons",
-  "generated-at": "2026-12-11T17:44:42Z",
-  "node-count": 180,
+  "generated-at": "2026-12-12T10:50:48Z",
+  "node-count": 183,
   "nodes": [
     {
       "id": "concept-epistemically-bounded-autonomous-discovery",
@@ -3880,6 +3880,30 @@
       ]
     },
     {
+      "id": "derivative-autonomous-discovery-exp5-stress",
+      "type": "derivative",
+      "path": "derivatives/derivative-autonomous-discovery-exp5-stress.md",
+      "name": "Autonomous Discovery Exp 5 Adversarial Stress & Failure-Cliffs Summary",
+      "status": "active",
+      "modified": "2026-12-12T10:50:48Z",
+      "provenance-hash": "7a034f247f7a6399ed65e0180b5d5c8ab55ae7cb320546edc364eee42443ab06",
+      "summary": "- **Artifact:** `analysis/autonomous_discovery_exp5_stress_limits.json` (`sha256:7f62d47526553539330cc54f64c4450c13044a31e3f71de85b83c6b9198802a2`)",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        },
+        {
+          "type": "produced-by",
+          "target": "method-cross-vendor-autonomous-bench"
+        },
+        {
+          "type": "supports-experiment",
+          "target": "experiment-epistemically-bounded-autonomous-discovery"
+        }
+      ]
+    },
+    {
       "id": "experiment-epistemically-bounded-autonomous-discovery",
       "type": "experiment",
       "path": "experiments/experiment-epistemically-bounded-autonomous-discovery.md",
@@ -3900,6 +3924,38 @@
         {
           "type": "analyzed-by",
           "target": "method-cross-vendor-autonomous-bench"
+        }
+      ]
+    },
+    {
+      "id": "finding-autonomous-discovery-breaking-points",
+      "type": "finding",
+      "path": "findings/finding-autonomous-discovery-breaking-points.md",
+      "name": "Four Structural Breaking Points and Statistical Ceilings of Autonomous Graph Discovery",
+      "status": "verified",
+      "modified": "2026-12-12T10:50:48Z",
+      "provenance-hash": "05eac012a21031fd21eff8841c15d51b6c1d1164501c97c537a3200f78912af9",
+      "summary": "Maps four concrete boundary conditions where autonomous graph discovery degrades below 100%: top-k global-cardinality limits (75.0%->87.5%), SHA-256-valid causal/leakage traps (25…",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        },
+        {
+          "type": "extends",
+          "target": "finding-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "addresses-concept",
+          "target": "concept-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "based-on",
+          "target": "derivative-autonomous-discovery-exp5-stress"
+        },
+        {
+          "type": "based-on",
+          "target": "experiment-epistemically-bounded-autonomous-discovery"
         }
       ]
     },
@@ -4730,6 +4786,42 @@
         {
           "type": "regenerates",
           "target": "derivative-autonomous-discovery-exp1-4"
+        },
+        {
+          "type": "supports-experiment",
+          "target": "experiment-epistemically-bounded-autonomous-discovery"
+        }
+      ]
+    },
+    {
+      "id": "run-autonomous-discovery-exp5-stress",
+      "type": "run-record",
+      "path": "run-records/run-autonomous-discovery-exp5-stress.md",
+      "name": "Execute Exp 5 Adversarial Stress & Failure-Cliffs Suite",
+      "status": "executed",
+      "modified": "2026-12-12T10:50:48Z",
+      "provenance-hash": "f0fad16bc6d67e8df48324e4a6078454665f413af1c70a764d6ebae644abe41c",
+      "summary": "- **Script SHA-256:** `bede535f29b72a217468dafb11fd947af1c6aa7083c6fc1172a2037179a388eb`",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        },
+        {
+          "type": "reruns",
+          "target": "method-cross-vendor-autonomous-bench"
+        },
+        {
+          "type": "consumes",
+          "target": "dataset-abide1-pcp-cc400"
+        },
+        {
+          "type": "consumes",
+          "target": "dataset-adhd200-cpac-fmriprep"
+        },
+        {
+          "type": "regenerates",
+          "target": "derivative-autonomous-discovery-exp5-stress"
         },
         {
           "type": "supports-experiment",
