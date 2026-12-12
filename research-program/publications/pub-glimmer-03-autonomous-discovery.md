@@ -14,7 +14,7 @@ venue: Glimmer Systems Preprint Series (Paper 03)
 url: https://github.com/opscientia/glimmer/tree/main/papers/03-autonomous-discovery
 citekey: eldamaty2026autonomous
 created: '2026-12-12T16:33:49Z'
-modified: '2026-12-12T16:33:49Z'
+modified: '2026-12-12T18:06:54Z'
 edges:
 - type: in-program
   target: program-glimmer-autonomous-discovery
@@ -36,6 +36,22 @@ edges:
   target: finding-autonomous-discovery-breaking-points
 - type: cross-project
   target: opscientia-glimmer:paper-03-autonomous-discovery
+- type: authored-by
+  target: persona-shady-eldamaty
+- type: cites-dataset
+  target: dataset-dandi-000623
+- type: cites-dataset
+  target: dataset-openneuro-ds004798
+- type: cites-dataset
+  target: dataset-openneuro-ds003020
+- type: cites-dataset
+  target: dataset-dandi-000128
+- type: cites-dataset
+  target: dataset-abide1-pcp-cc400
+- type: cites-dataset
+  target: dataset-adhd200-cpac-fmriprep
+- type: cites-dataset
+  target: dataset-ads-enclave-policy-anchor
 provenance-hash: 2eae410e37b429933463461cecd71a3788c4927951ce91f0888c1e6d08a0d28b
 ---
 

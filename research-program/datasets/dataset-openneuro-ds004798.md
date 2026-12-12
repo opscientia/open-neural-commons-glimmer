@@ -4,7 +4,7 @@ type: dataset
 name: 'fMRI data for: Multimodal single-neuron, intracranial EEG, and fMRI brain responses
   during movie watching in human patients (ds004798)'
 created: '2026-12-11T17:04:35Z'
-modified: '2026-12-11T17:04:35Z'
+modified: '2026-12-12T18:06:54Z'
 description: 'Canonical OpenNeuro BIDS dataset ds004798 (v1.0.5). Modalities: mri.
   Subjects: 15; Files: 397.'
 modality: mri
@@ -39,6 +39,8 @@ edges:
   target: instrument-mri-fmri
 - type: acquired-with
   target: instrument-intracranial-ieeg
+- type: derives-from
+  target: dataset-dandi-000623
 cohort-n: 15
 datalad-commit-sha: 71af7044d3510474db337225d30f9bd7377e5513
 provenance-hash: 03ab85cd221ea645b5b8c01cc70eeaf42843e7cd858f7f8d4e2e7239c7ae6b92

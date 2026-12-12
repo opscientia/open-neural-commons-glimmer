@@ -3,8 +3,8 @@
   "dataset-name": "Open Neural Discovery Commons",
   "created": "2026-12-11T17:04:20Z",
   "root-node": "program-open-neural-discovery-commons",
-  "generated-at": "2026-12-12T16:33:50Z",
-  "node-count": 187,
+  "generated-at": "2026-12-12T18:06:54Z",
+  "node-count": 192,
   "nodes": [
     {
       "id": "concept-epistemically-bounded-autonomous-discovery",
@@ -3588,7 +3588,7 @@
       "type": "dataset",
       "path": "datasets/dataset-openneuro-ds004798.md",
       "name": "fMRI data for: Multimodal single-neuron, intracranial EEG, and fMRI brain responses during movie watching in human patients (ds004798)",
-      "modified": "2026-12-11T17:04:35Z",
+      "modified": "2026-12-12T18:06:54Z",
       "provenance-hash": "03ab85cd221ea645b5b8c01cc70eeaf42843e7cd858f7f8d4e2e7239c7ae6b92",
       "summary": "Canonical OpenNeuro BIDS dataset ds004798 (v1.0.5). Modalities: mri. Subjects: 15; Files: 397.",
       "edges": [
@@ -3607,6 +3607,10 @@
         {
           "type": "acquired-with",
           "target": "instrument-intracranial-ieeg"
+        },
+        {
+          "type": "derives-from",
+          "target": "dataset-dandi-000623"
         }
       ]
     },
@@ -3933,7 +3937,7 @@
       "path": "experiments/experiment-epistemically-bounded-autonomous-discovery.md",
       "name": "Cross-Vendor Autonomous Discovery Evaluation (Exp 1-4)",
       "status": "executed",
-      "modified": "2026-12-12T16:33:49Z",
+      "modified": "2026-12-12T18:06:54Z",
       "provenance-hash": "23609d298ae2577ae305dad81cdd753daa8ae98aa1c39b1a5af413cd40dd6160",
       "summary": "Evaluates Raw Repo vs DataLad-Only vs Glimmer+DataLad+AEX across Gemini 3 Flash (`gemini-3-flash-preview` via TAP), Claude Sonnet 5.5 (`claude-sonnet-5-5` via Claude Code CLI), an…",
       "edges": [
@@ -3956,6 +3960,38 @@
         {
           "type": "cross-project",
           "target": "opscientia-glimmer:examples-autonomous-discovery-bench"
+        },
+        {
+          "type": "realized-by",
+          "target": "dataset-dandi-000623"
+        },
+        {
+          "type": "realized-by",
+          "target": "dataset-openneuro-ds004798"
+        },
+        {
+          "type": "realized-by",
+          "target": "dataset-openneuro-ds003020"
+        },
+        {
+          "type": "realized-by",
+          "target": "dataset-dandi-000128"
+        },
+        {
+          "type": "realized-by",
+          "target": "dataset-abide1-pcp-cc400"
+        },
+        {
+          "type": "realized-by",
+          "target": "dataset-adhd200-cpac-fmriprep"
+        },
+        {
+          "type": "realized-by",
+          "target": "dataset-ads-enclave-policy-anchor"
+        },
+        {
+          "type": "cited-in",
+          "target": "pub-glimmer-03-autonomous-discovery"
         }
       ]
     },
@@ -4034,7 +4070,7 @@
       "name": "Open Neural Discovery Commons",
       "status": "active",
       "subtype": "initiative",
-      "modified": "2026-12-11T17:04:55Z",
+      "modified": "2026-12-12T18:06:54Z",
       "provenance-hash": "f466ddec611ca6d5d84b9366d41c38d8fd1ccd80feede2716667a14f8b67619b",
       "summary": "Research-object knowledge base initialized with Glimmer v0.8.0.",
       "edges": [
@@ -4689,6 +4725,22 @@
         {
           "type": "includes-dataset",
           "target": "dataset-ads-enclave-policy-anchor"
+        },
+        {
+          "type": "led-by",
+          "target": "persona-shady-eldamaty"
+        },
+        {
+          "type": "funded-by",
+          "target": "org-opsci"
+        },
+        {
+          "type": "funded-by",
+          "target": "org-openneuro"
+        },
+        {
+          "type": "funded-by",
+          "target": "org-dandi-archive"
         }
       ]
     },
@@ -4802,13 +4854,113 @@
       "edges": []
     },
     {
+      "id": "org-dandi-archive",
+      "type": "organization",
+      "path": "organizations/org-dandi-archive.md",
+      "name": "DANDI Neurophysiology Archive",
+      "subtype": "consortium",
+      "modified": "2026-12-12T18:06:54Z",
+      "provenance-hash": "f33876d8153cff3099a2970f11a56baaf1c0306a45870679aa6a28928da5f3f5",
+      "summary": "Public NWB neurophysiology archive providing 88 intracortical, iEEG, and optical datasets in the Commons.",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        }
+      ]
+    },
+    {
+      "id": "org-human-tech",
+      "type": "organization",
+      "path": "organizations/org-human-tech.md",
+      "name": "human.tech (Agent Exchange & WaaP)",
+      "subtype": "consortium",
+      "modified": "2026-12-12T18:06:54Z",
+      "provenance-hash": "4fe9228ae444708a7a78cc95890ed3a07f128fb29e090960b540f9b59a870c08",
+      "summary": "Decentralized identity (WaaP) and federated agent compute/inference router (AEX) powering cryptographic worker receipts and campaign points.",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        }
+      ]
+    },
+    {
+      "id": "org-openneuro",
+      "type": "organization",
+      "path": "organizations/org-openneuro.md",
+      "name": "OpenNeuro BIDS Archive",
+      "subtype": "consortium",
+      "modified": "2026-12-12T18:06:54Z",
+      "provenance-hash": "5052667903a3250668e26810cea6a624acd01fc0aed6f20fd44dc4fe88ceae79",
+      "summary": "Public DataLad-native neuroimaging archive providing 72 canonical BIDS datasets in the Commons.",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        }
+      ]
+    },
+    {
+      "id": "org-opsci",
+      "type": "organization",
+      "path": "organizations/org-opsci.md",
+      "name": "Opscientia (OpSci)",
+      "subtype": "institution",
+      "modified": "2026-12-12T18:06:54Z",
+      "provenance-hash": "5b9578602b1dbff9ad56102266b9bd213267b9a93501822bf971343f96a99a35",
+      "summary": "California non-profit open-science foundation stewarding Glimmer (`opscientia/glimmer`) and the Open Neural Discovery Commons.",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        }
+      ]
+    },
+    {
+      "id": "persona-shady-eldamaty",
+      "type": "persona",
+      "path": "personas/persona-shady-eldamaty.md",
+      "name": "Shady El Damaty",
+      "subtype": "researcher",
+      "modified": "2026-12-12T18:06:54Z",
+      "provenance-hash": "243846d453351221aace0bca087c1cc5096085d3da5fbea707e8a8f44d6589db",
+      "summary": "Founder of OpSci and co-founder of human.tech; architect of Glimmer (`glimmer-rokb`) and lead author of Papers 01–03.",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        },
+        {
+          "type": "in-program",
+          "target": "program-glimmer-autonomous-discovery"
+        },
+        {
+          "type": "affiliated-with",
+          "target": "org-opsci"
+        },
+        {
+          "type": "affiliated-with",
+          "target": "org-human-tech"
+        },
+        {
+          "type": "leads",
+          "target": "program-open-neural-discovery-commons"
+        },
+        {
+          "type": "leads",
+          "target": "program-glimmer-autonomous-discovery"
+        }
+      ]
+    },
+    {
       "id": "program-glimmer-autonomous-discovery",
       "type": "program",
       "path": "programs/program-glimmer-autonomous-discovery.md",
       "name": "Epistemically Bounded Autonomous Discovery Subproject",
       "status": "active",
       "subtype": "subproject",
-      "modified": "2026-12-12T16:33:49Z",
+      "modified": "2026-12-12T18:06:54Z",
       "provenance-hash": "6849154ddfb9831fa03487eb0bde27c33dab9f28447e875b148d35aec63ad142",
       "summary": "Metascience and systems evaluation subproject nested inside the **Open Neural Discovery Commons** (`program-open-neural-discovery-commons`) and cross-linked to the core **`opscien…",
       "edges": [
@@ -4835,6 +4987,18 @@
         {
           "type": "cross-project",
           "target": "ads-glimmer-graph:program-ads"
+        },
+        {
+          "type": "led-by",
+          "target": "persona-shady-eldamaty"
+        },
+        {
+          "type": "funded-by",
+          "target": "org-opsci"
+        },
+        {
+          "type": "funded-by",
+          "target": "org-human-tech"
         }
       ]
     },
@@ -4845,7 +5009,7 @@
       "name": "Reproducibility as Knowledge Graph Navigation: Glimmer, a Research-Object Knowledge Base for AI-Native Neuroimaging Analysis",
       "status": "submitted",
       "role": "external-reference",
-      "modified": "2026-12-12T16:33:49Z",
+      "modified": "2026-12-12T18:06:54Z",
       "provenance-hash": "04863a736b105505cab0ac4cfc9bb0463bd9a612320cb34bb39fafcadc1f3dcb",
       "summary": "Paper 01 in the `opscientia/glimmer` series: introduces the 14-entity typed Research-Object Knowledge Base (RO-KB) and frames verification as navigable provenance.",
       "edges": [
@@ -4856,6 +5020,10 @@
         {
           "type": "cross-project",
           "target": "opscientia-glimmer:paper-01-knowledge-graph-navigation"
+        },
+        {
+          "type": "authored-by",
+          "target": "persona-shady-eldamaty"
         }
       ]
     },
@@ -4866,7 +5034,7 @@
       "name": "Proactive Provenance: Making Research-Object Knowledge Graphs Executable and Three-Tier Verifiable",
       "status": "preprint",
       "role": "external-reference",
-      "modified": "2026-12-12T16:33:49Z",
+      "modified": "2026-12-12T18:06:54Z",
       "provenance-hash": "ec057d451e2b2c9978a6b2ffb90f54b3bcb9c5ff13c4dcf6d6d10d0453cec179",
       "summary": "Paper 02 in the `opscientia/glimmer` series: introduces executable `run-record` sidecars, SHA-256 input gating, and multi-tier deterministic/stochastic replay verification.",
       "edges": [
@@ -4881,6 +5049,10 @@
         {
           "type": "cross-project",
           "target": "opscientia-glimmer:paper-02-proactive-provenance"
+        },
+        {
+          "type": "authored-by",
+          "target": "persona-shady-eldamaty"
         }
       ]
     },
@@ -4891,7 +5063,7 @@
       "name": "Epistemically Bounded Autonomous Discovery: Frontier-Model-Agnostic Research Graphs Over Federated Compute Markets",
       "status": "preprint",
       "role": "project-output",
-      "modified": "2026-12-12T16:33:49Z",
+      "modified": "2026-12-12T18:06:54Z",
       "provenance-hash": "2eae410e37b429933463461cecd71a3788c4927951ce91f0888c1e6d08a0d28b",
       "summary": "Paper 03 in the `opscientia/glimmer` series: pairs Glimmer with DataLad/`git-annex` zero-download `SHA256E` custody and federated AEX compute/inference routing across the 163-data…",
       "edges": [
@@ -4934,6 +5106,38 @@
         {
           "type": "cross-project",
           "target": "opscientia-glimmer:paper-03-autonomous-discovery"
+        },
+        {
+          "type": "authored-by",
+          "target": "persona-shady-eldamaty"
+        },
+        {
+          "type": "cites-dataset",
+          "target": "dataset-dandi-000623"
+        },
+        {
+          "type": "cites-dataset",
+          "target": "dataset-openneuro-ds004798"
+        },
+        {
+          "type": "cites-dataset",
+          "target": "dataset-openneuro-ds003020"
+        },
+        {
+          "type": "cites-dataset",
+          "target": "dataset-dandi-000128"
+        },
+        {
+          "type": "cites-dataset",
+          "target": "dataset-abide1-pcp-cc400"
+        },
+        {
+          "type": "cites-dataset",
+          "target": "dataset-adhd200-cpac-fmriprep"
+        },
+        {
+          "type": "cites-dataset",
+          "target": "dataset-ads-enclave-policy-anchor"
         }
       ]
     },

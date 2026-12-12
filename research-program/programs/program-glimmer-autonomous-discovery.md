@@ -3,7 +3,7 @@ id: program-glimmer-autonomous-discovery
 type: program
 name: Epistemically Bounded Autonomous Discovery Subproject
 created: '2026-12-12T16:33:49Z'
-modified: '2026-12-12T16:33:49Z'
+modified: '2026-12-12T18:06:54Z'
 program-kind: subproject
 status: active
 edges:
@@ -19,6 +19,12 @@ edges:
   target: opscientia-glimmer:glimmer-rokb
 - type: cross-project
   target: ads-glimmer-graph:program-ads
+- type: led-by
+  target: persona-shady-eldamaty
+- type: funded-by
+  target: org-opsci
+- type: funded-by
+  target: org-human-tech
 provenance-hash: 6849154ddfb9831fa03487eb0bde27c33dab9f28447e875b148d35aec63ad142
 ---
 

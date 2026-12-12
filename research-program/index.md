@@ -3,7 +3,7 @@ id: program-open-neural-discovery-commons
 type: program
 name: Open Neural Discovery Commons
 created: '2026-12-11T17:04:20Z'
-modified: '2026-12-11T17:04:55Z'
+modified: '2026-12-12T18:06:54Z'
 program-kind: initiative
 status: active
 edges:
@@ -333,6 +333,14 @@ edges:
   target: dataset-adhd200-cpac-fmriprep
 - type: includes-dataset
   target: dataset-ads-enclave-policy-anchor
+- type: led-by
+  target: persona-shady-eldamaty
+- type: funded-by
+  target: org-opsci
+- type: funded-by
+  target: org-openneuro
+- type: funded-by
+  target: org-dandi-archive
 provenance-hash: f466ddec611ca6d5d84b9366d41c38d8fd1ccd80feede2716667a14f8b67619b
 ---
 
