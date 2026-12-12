@@ -1,7 +1,7 @@
 ---
 type: dataset
 created: '2026-12-11T17:04:55Z'
-modified: '2026-12-11T17:04:55Z'
+modified: '2026-12-12T16:33:49Z'
 id: dataset-ads-enclave-policy-anchor
 name: Adolescent Development Study (ADS) — Institutional Enclave Policy Anchor
 description: 'Controlled-access longitudinal multimodal cohort (fMRI, 3-shell HARDI,
@@ -33,6 +33,8 @@ edges:
   target: standard-bids
 - type: acquired-with
   target: instrument-mri-fmri
+- type: cross-project
+  target: ads-glimmer-graph:dataset-ads-bids
 provenance-hash: ecd7172bdb71074e131dad94dcf8c6f75fd2e4e2f726b716118acf3523919be0
 ---
 

@@ -4,7 +4,7 @@ type: finding
 name: Four Structural Breaking Points and Statistical Ceilings of Autonomous Graph
   Discovery
 created: '2026-12-12T10:50:48Z'
-modified: '2026-12-12T10:50:48Z'
+modified: '2026-12-12T16:33:49Z'
 status: verified
 interpretation: 'Maps four concrete boundary conditions where autonomous graph discovery
   degrades below 100%: top-k global-cardinality limits (75.0%->87.5%), SHA-256-valid
@@ -25,6 +25,8 @@ edges:
   target: derivative-autonomous-discovery-exp5-stress
 - type: based-on
   target: experiment-epistemically-bounded-autonomous-discovery
+- type: in-program
+  target: program-glimmer-autonomous-discovery
 provenance-hash: 05eac012a21031fd21eff8841c15d51b6c1d1164501c97c537a3200f78912af9
 ---
 

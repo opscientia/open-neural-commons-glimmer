@@ -1,7 +1,7 @@
 ---
 type: dataset
 created: '2026-12-11T17:04:55Z'
-modified: '2026-12-11T17:04:55Z'
+modified: '2026-12-12T16:33:49Z'
 id: dataset-abide1-pcp-cc400
 name: ABIDE I Preprocessed Connectomes Project (CC400, N=871)
 description: Multi-site (20 sites, N=871) open clinical Autism Brain Imaging Data
@@ -31,6 +31,8 @@ edges:
   target: standard-bids
 - type: acquired-with
   target: instrument-mri-fmri
+- type: cross-project
+  target: ads-glimmer-graph:dataset-abide-i
 provenance-hash: 83bbd18df98a0d456d90473e4ff381f3767a6c36c42ff695d5f3ac2c589a9d26
 ---
 

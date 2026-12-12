@@ -1,7 +1,7 @@
 ---
 type: dataset
 created: '2026-12-11T17:04:55Z'
-modified: '2026-12-11T17:04:55Z'
+modified: '2026-12-12T16:33:49Z'
 id: dataset-adhd200-cpac-fmriprep
 name: ADHD-200 Clinical Multi-Site Resting-State fMRI (N=155)
 description: Open clinical ADHD-200 pediatric/adolescent fMRI benchmark cohort (N=155)
@@ -30,6 +30,8 @@ edges:
   target: standard-bids
 - type: acquired-with
   target: instrument-mri-fmri
+- type: cross-project
+  target: ads-glimmer-graph:dataset-adhd-200
 provenance-hash: 54b837d45026b50bc5c25ea4cc00a996fea4de76074ebb2820a6ce89adbf4569
 ---
 

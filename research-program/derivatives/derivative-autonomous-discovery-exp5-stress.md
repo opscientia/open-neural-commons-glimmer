@@ -3,7 +3,7 @@ id: derivative-autonomous-discovery-exp5-stress
 type: derivative
 name: Autonomous Discovery Exp 5 Adversarial Stress & Failure-Cliffs Summary
 created: '2026-12-12T10:50:48Z'
-modified: '2026-12-12T10:50:48Z'
+modified: '2026-12-12T16:33:49Z'
 status: active
 provenance-mode: stochastic
 output-path: analysis/autonomous_discovery_exp5_stress_limits.json
@@ -18,6 +18,8 @@ edges:
   target: method-cross-vendor-autonomous-bench
 - type: supports-experiment
   target: experiment-epistemically-bounded-autonomous-discovery
+- type: in-program
+  target: program-glimmer-autonomous-discovery
 provenance-hash: 7a034f247f7a6399ed65e0180b5d5c8ab55ae7cb320546edc364eee42443ab06
 ---
 

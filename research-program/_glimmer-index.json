@@ -3,8 +3,8 @@
   "dataset-name": "Open Neural Discovery Commons",
   "created": "2026-12-11T17:04:20Z",
   "root-node": "program-open-neural-discovery-commons",
-  "generated-at": "2026-12-12T10:50:48Z",
-  "node-count": 183,
+  "generated-at": "2026-12-12T16:33:50Z",
+  "node-count": 187,
   "nodes": [
     {
       "id": "concept-epistemically-bounded-autonomous-discovery",
@@ -12,13 +12,17 @@
       "path": "concepts/concept-epistemically-bounded-autonomous-discovery.md",
       "name": "Epistemically Bounded Frontier-Model-Agnostic Autonomous Discovery",
       "subtype": "hypothesis",
-      "modified": "2026-12-11T17:44:42Z",
+      "modified": "2026-12-12T16:33:49Z",
       "provenance-hash": "c43ff4dbb5dc96b5da4b438298e19270a685767ca958050e38933be85ffa957f",
       "summary": "A typed research-object graph over DataLad and federated compute markets eliminates cross-vendor handoff bloat, hallucinations, and autonomous p-hacking.",
       "edges": [
         {
           "type": "in-program",
           "target": "program-open-neural-discovery-commons"
+        },
+        {
+          "type": "in-program",
+          "target": "program-glimmer-autonomous-discovery"
         }
       ]
     },
@@ -27,7 +31,7 @@
       "type": "dataset",
       "path": "datasets/dataset-abide1-pcp-cc400.md",
       "name": "ABIDE I Preprocessed Connectomes Project (CC400, N=871)",
-      "modified": "2026-12-11T17:04:55Z",
+      "modified": "2026-12-12T16:33:49Z",
       "provenance-hash": "83bbd18df98a0d456d90473e4ff381f3767a6c36c42ff695d5f3ac2c589a9d26",
       "summary": "Multi-site (20 sites, N=871) open clinical Autism Brain Imaging Data Exchange I resting-state fMRI cohort used as an open-public Tier-C benchmark.",
       "edges": [
@@ -42,6 +46,10 @@
         {
           "type": "acquired-with",
           "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "cross-project",
+          "target": "ads-glimmer-graph:dataset-abide-i"
         }
       ]
     },
@@ -50,7 +58,7 @@
       "type": "dataset",
       "path": "datasets/dataset-adhd200-cpac-fmriprep.md",
       "name": "ADHD-200 Clinical Multi-Site Resting-State fMRI (N=155)",
-      "modified": "2026-12-11T17:04:55Z",
+      "modified": "2026-12-12T16:33:49Z",
       "provenance-hash": "54b837d45026b50bc5c25ea4cc00a996fea4de76074ebb2820a6ce89adbf4569",
       "summary": "Open clinical ADHD-200 pediatric/adolescent fMRI benchmark cohort (N=155) for cross-site zero-shot generalization on open-public Tier-C compute.",
       "edges": [
@@ -65,6 +73,10 @@
         {
           "type": "acquired-with",
           "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "cross-project",
+          "target": "ads-glimmer-graph:dataset-adhd-200"
         }
       ]
     },
@@ -73,7 +85,7 @@
       "type": "dataset",
       "path": "datasets/dataset-ads-enclave-policy-anchor.md",
       "name": "Adolescent Development Study (ADS) — Institutional Enclave Policy Anchor",
-      "modified": "2026-12-11T17:04:55Z",
+      "modified": "2026-12-12T16:33:49Z",
       "provenance-hash": "ecd7172bdb71074e131dad94dcf8c6f75fd2e4e2f726b716118acf3523919be0",
       "summary": "Controlled-access longitudinal multimodal cohort (fMRI, 3-shell HARDI, 0.70mm T1w/T2w myelin). Tier-A restricted-irb policy anchor: jobs targeting this node must route strictly to…",
       "edges": [
@@ -88,6 +100,10 @@
         {
           "type": "acquired-with",
           "target": "instrument-mri-fmri"
+        },
+        {
+          "type": "cross-project",
+          "target": "ads-glimmer-graph:dataset-ads-bids"
         }
       ]
     },
@@ -3861,7 +3877,7 @@
       "path": "derivatives/derivative-autonomous-discovery-exp1-4.md",
       "name": "Autonomous Discovery Exp 1-4 Aggregate Summary",
       "status": "active",
-      "modified": "2026-12-11T17:44:22Z",
+      "modified": "2026-12-12T16:33:49Z",
       "provenance-hash": "5a2fc6d96203bffad883f3c3ef8ebe2a6a9880ac697330d7072d9c569dcdcb0f",
       "summary": "- **Artifact:** `analysis/autonomous_discovery_exp1_4_summary.json` (`sha256:d418bdc8b3b2b040b6b610338ed9aeb5c28de284c1292a7d3bec4c9a821ff0f3`)",
       "edges": [
@@ -3876,6 +3892,10 @@
         {
           "type": "supports-experiment",
           "target": "experiment-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "in-program",
+          "target": "program-glimmer-autonomous-discovery"
         }
       ]
     },
@@ -3885,7 +3905,7 @@
       "path": "derivatives/derivative-autonomous-discovery-exp5-stress.md",
       "name": "Autonomous Discovery Exp 5 Adversarial Stress & Failure-Cliffs Summary",
       "status": "active",
-      "modified": "2026-12-12T10:50:48Z",
+      "modified": "2026-12-12T16:33:49Z",
       "provenance-hash": "7a034f247f7a6399ed65e0180b5d5c8ab55ae7cb320546edc364eee42443ab06",
       "summary": "- **Artifact:** `analysis/autonomous_discovery_exp5_stress_limits.json` (`sha256:7f62d47526553539330cc54f64c4450c13044a31e3f71de85b83c6b9198802a2`)",
       "edges": [
@@ -3900,6 +3920,10 @@
         {
           "type": "supports-experiment",
           "target": "experiment-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "in-program",
+          "target": "program-glimmer-autonomous-discovery"
         }
       ]
     },
@@ -3909,9 +3933,9 @@
       "path": "experiments/experiment-epistemically-bounded-autonomous-discovery.md",
       "name": "Cross-Vendor Autonomous Discovery Evaluation (Exp 1-4)",
       "status": "executed",
-      "modified": "2026-12-11T17:44:22Z",
-      "provenance-hash": "60132458729f867b332b30a6235bb240c8866455b9da737bb951b7bc6b274a7d",
-      "summary": "Evaluates Raw Repo vs DataLad-Only vs Glimmer+DataLad+AEX across Gemini 3 Flash, Claude Sonnet 4.6, and OpenAI Codex.",
+      "modified": "2026-12-12T16:33:49Z",
+      "provenance-hash": "23609d298ae2577ae305dad81cdd753daa8ae98aa1c39b1a5af413cd40dd6160",
+      "summary": "Evaluates Raw Repo vs DataLad-Only vs Glimmer+DataLad+AEX across Gemini 3 Flash (`gemini-3-flash-preview` via TAP), Claude Sonnet 5.5 (`claude-sonnet-5-5` via Claude Code CLI), an…",
       "edges": [
         {
           "type": "in-program",
@@ -3924,6 +3948,14 @@
         {
           "type": "analyzed-by",
           "target": "method-cross-vendor-autonomous-bench"
+        },
+        {
+          "type": "in-program",
+          "target": "program-glimmer-autonomous-discovery"
+        },
+        {
+          "type": "cross-project",
+          "target": "opscientia-glimmer:examples-autonomous-discovery-bench"
         }
       ]
     },
@@ -3933,7 +3965,7 @@
       "path": "findings/finding-autonomous-discovery-breaking-points.md",
       "name": "Four Structural Breaking Points and Statistical Ceilings of Autonomous Graph Discovery",
       "status": "verified",
-      "modified": "2026-12-12T10:50:48Z",
+      "modified": "2026-12-12T16:33:49Z",
       "provenance-hash": "05eac012a21031fd21eff8841c15d51b6c1d1164501c97c537a3200f78912af9",
       "summary": "Maps four concrete boundary conditions where autonomous graph discovery degrades below 100%: top-k global-cardinality limits (75.0%->87.5%), SHA-256-valid causal/leakage traps (25…",
       "edges": [
@@ -3956,6 +3988,10 @@
         {
           "type": "based-on",
           "target": "experiment-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "in-program",
+          "target": "program-glimmer-autonomous-discovery"
         }
       ]
     },
@@ -3965,9 +4001,9 @@
       "path": "findings/finding-epistemically-bounded-autonomous-discovery.md",
       "name": "Glimmer + DataLad + AEX Eliminates Cross-Vendor Drift, Context Bloat, and Autonomous p-Hacking",
       "status": "verified",
-      "modified": "2026-12-11T17:44:42Z",
-      "provenance-hash": "f31c6296fb5726a9997fe64cacbe6c48c11442ce47c0ce1fe8f977b6b2a83c4c",
-      "summary": "Across 84 live calls spanning Gemini 3 Flash, Claude Sonnet 4.6, and OpenAI Codex, Glimmer+DataLad+AEX achieved 100% task accuracy (18/18), 17.9x prompt compression, 12.3x lower d…",
+      "modified": "2026-12-12T16:33:49Z",
+      "provenance-hash": "b22a4689c2782f2b57e80e585aa28189b8c630dc1d50bcfdc3d19db63b5918a9",
+      "summary": "Across 84 live calls spanning gemini-3-flash-preview, claude-sonnet-5-5, and gpt-6-astra, Glimmer+DataLad+AEX achieved 100% task accuracy (18/18), 17.9x prompt compression, 12.3x…",
       "edges": [
         {
           "type": "in-program",
@@ -3984,6 +4020,10 @@
         {
           "type": "based-on",
           "target": "experiment-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "in-program",
+          "target": "program-glimmer-autonomous-discovery"
         }
       ]
     },
@@ -4723,13 +4763,21 @@
       "type": "method",
       "path": "methods/method-cross-vendor-autonomous-bench.md",
       "name": "Cross-Vendor Autonomous Discovery Benchmark Harness (Exp 1-4)",
-      "modified": "2026-12-11T17:44:22Z",
-      "provenance-hash": "49d99d660842fd1f25f12b933500ff4c12a295fe34db955731eb603876bf0be4",
-      "summary": "84 live frontier LLM calls across Google Gemini 3 Flash (human.tech TAP), Anthropic Claude Sonnet 4.6, and OpenAI Codex, plus 500-campaign Monte Carlo FDR study and 61.75 TB zero-…",
+      "modified": "2026-12-12T16:33:49Z",
+      "provenance-hash": "c3d0da6a1910d40ea991be8141d9dbbd9d13f85097dabc2acf0937465e4bc477",
+      "summary": "84 live frontier LLM calls across Google Gemini 3 Flash (`gemini-3-flash-preview` via TAP) (human.tech TAP), Anthropic Claude Sonnet 5.5 (`claude-sonnet-5-5` via Claude Code CLI),…",
       "edges": [
         {
           "type": "in-program",
           "target": "program-open-neural-discovery-commons"
+        },
+        {
+          "type": "in-program",
+          "target": "program-glimmer-autonomous-discovery"
+        },
+        {
+          "type": "cross-project",
+          "target": "opscientia-glimmer:examples-autonomous-discovery-bench"
         }
       ]
     },
@@ -4754,14 +4802,150 @@
       "edges": []
     },
     {
+      "id": "program-glimmer-autonomous-discovery",
+      "type": "program",
+      "path": "programs/program-glimmer-autonomous-discovery.md",
+      "name": "Epistemically Bounded Autonomous Discovery Subproject",
+      "status": "active",
+      "subtype": "subproject",
+      "modified": "2026-12-12T16:33:49Z",
+      "provenance-hash": "6849154ddfb9831fa03487eb0bde27c33dab9f28447e875b148d35aec63ad142",
+      "summary": "Metascience and systems evaluation subproject nested inside the **Open Neural Discovery Commons** (`program-open-neural-discovery-commons`) and cross-linked to the core **`opscien…",
+      "edges": [
+        {
+          "type": "part-of",
+          "target": "program-open-neural-discovery-commons"
+        },
+        {
+          "type": "includes-experiment",
+          "target": "experiment-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "addresses-concept",
+          "target": "concept-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "cited-in",
+          "target": "pub-glimmer-03-autonomous-discovery"
+        },
+        {
+          "type": "cross-project",
+          "target": "opscientia-glimmer:glimmer-rokb"
+        },
+        {
+          "type": "cross-project",
+          "target": "ads-glimmer-graph:program-ads"
+        }
+      ]
+    },
+    {
+      "id": "pub-glimmer-01-kg-navigation",
+      "type": "publication",
+      "path": "publications/pub-glimmer-01-kg-navigation.md",
+      "name": "Reproducibility as Knowledge Graph Navigation: Glimmer, a Research-Object Knowledge Base for AI-Native Neuroimaging Analysis",
+      "status": "submitted",
+      "role": "external-reference",
+      "modified": "2026-12-12T16:33:49Z",
+      "provenance-hash": "04863a736b105505cab0ac4cfc9bb0463bd9a612320cb34bb39fafcadc1f3dcb",
+      "summary": "Paper 01 in the `opscientia/glimmer` series: introduces the 14-entity typed Research-Object Knowledge Base (RO-KB) and frames verification as navigable provenance.",
+      "edges": [
+        {
+          "type": "addresses-concept",
+          "target": "concept-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "cross-project",
+          "target": "opscientia-glimmer:paper-01-knowledge-graph-navigation"
+        }
+      ]
+    },
+    {
+      "id": "pub-glimmer-02-proactive-provenance",
+      "type": "publication",
+      "path": "publications/pub-glimmer-02-proactive-provenance.md",
+      "name": "Proactive Provenance: Making Research-Object Knowledge Graphs Executable and Three-Tier Verifiable",
+      "status": "preprint",
+      "role": "external-reference",
+      "modified": "2026-12-12T16:33:49Z",
+      "provenance-hash": "ec057d451e2b2c9978a6b2ffb90f54b3bcb9c5ff13c4dcf6d6d10d0453cec179",
+      "summary": "Paper 02 in the `opscientia/glimmer` series: introduces executable `run-record` sidecars, SHA-256 input gating, and multi-tier deterministic/stochastic replay verification.",
+      "edges": [
+        {
+          "type": "extends",
+          "target": "pub-glimmer-01-kg-navigation"
+        },
+        {
+          "type": "addresses-concept",
+          "target": "concept-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "cross-project",
+          "target": "opscientia-glimmer:paper-02-proactive-provenance"
+        }
+      ]
+    },
+    {
+      "id": "pub-glimmer-03-autonomous-discovery",
+      "type": "publication",
+      "path": "publications/pub-glimmer-03-autonomous-discovery.md",
+      "name": "Epistemically Bounded Autonomous Discovery: Frontier-Model-Agnostic Research Graphs Over Federated Compute Markets",
+      "status": "preprint",
+      "role": "project-output",
+      "modified": "2026-12-12T16:33:49Z",
+      "provenance-hash": "2eae410e37b429933463461cecd71a3788c4927951ce91f0888c1e6d08a0d28b",
+      "summary": "Paper 03 in the `opscientia/glimmer` series: pairs Glimmer with DataLad/`git-annex` zero-download `SHA256E` custody and federated AEX compute/inference routing across the 163-data…",
+      "edges": [
+        {
+          "type": "in-program",
+          "target": "program-glimmer-autonomous-discovery"
+        },
+        {
+          "type": "in-program",
+          "target": "program-open-neural-discovery-commons"
+        },
+        {
+          "type": "extends",
+          "target": "pub-glimmer-02-proactive-provenance"
+        },
+        {
+          "type": "addresses-concept",
+          "target": "concept-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "cites-method",
+          "target": "method-cross-vendor-autonomous-bench"
+        },
+        {
+          "type": "cites-derivative",
+          "target": "derivative-autonomous-discovery-exp1-4"
+        },
+        {
+          "type": "cites-derivative",
+          "target": "derivative-autonomous-discovery-exp5-stress"
+        },
+        {
+          "type": "cites-finding",
+          "target": "finding-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "cites-finding",
+          "target": "finding-autonomous-discovery-breaking-points"
+        },
+        {
+          "type": "cross-project",
+          "target": "opscientia-glimmer:paper-03-autonomous-discovery"
+        }
+      ]
+    },
+    {
       "id": "run-autonomous-discovery-exp1-4",
       "type": "run-record",
       "path": "run-records/run-autonomous-discovery-exp1-4.md",
       "name": "Execute Cross-Vendor Autonomous Discovery Benchmark (Exp 1-4)",
       "status": "executed",
-      "modified": "2026-12-11T17:44:42Z",
-      "provenance-hash": "fe8620a6a6124388de20b137852687aaaca380d9505a8518168c4e185bb3d936",
-      "summary": "- **Script SHA-256:** `717eca6b4f5b1954093adde5e4153e5158247a24f78f630009de23365171f334`",
+      "modified": "2026-12-12T16:33:49Z",
+      "provenance-hash": "bb31eb583cf70f1baae121b65d6a1d8ebd1b60e615bf2ddb96a3af7f463c0ff1",
+      "summary": "- **Script SHA-256:** `bd4c78b7712dd196605a28c7d18a2572b0d8fb6268a9a8be2de6d5985b62b480`",
       "edges": [
         {
           "type": "in-program",
@@ -4790,6 +4974,10 @@
         {
           "type": "supports-experiment",
           "target": "experiment-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "in-program",
+          "target": "program-glimmer-autonomous-discovery"
         }
       ]
     },
@@ -4799,9 +4987,9 @@
       "path": "run-records/run-autonomous-discovery-exp5-stress.md",
       "name": "Execute Exp 5 Adversarial Stress & Failure-Cliffs Suite",
       "status": "executed",
-      "modified": "2026-12-12T10:50:48Z",
-      "provenance-hash": "f0fad16bc6d67e8df48324e4a6078454665f413af1c70a764d6ebae644abe41c",
-      "summary": "- **Script SHA-256:** `bede535f29b72a217468dafb11fd947af1c6aa7083c6fc1172a2037179a388eb`",
+      "modified": "2026-12-12T16:33:49Z",
+      "provenance-hash": "c064721e52e47f854161b539206ea35cbd38d1540daa1769ff813decbd200c4f",
+      "summary": "- **Script SHA-256:** `f3e7468055ef97164084457de2e5159ec594c7339a07b6bcf9083acf99d30928`",
       "edges": [
         {
           "type": "in-program",
@@ -4826,6 +5014,10 @@
         {
           "type": "supports-experiment",
           "target": "experiment-epistemically-bounded-autonomous-discovery"
+        },
+        {
+          "type": "in-program",
+          "target": "program-glimmer-autonomous-discovery"
         }
       ]
     },
