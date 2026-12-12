@@ -3,7 +3,7 @@
   "dataset-name": "Open Neural Discovery Commons",
   "created": "2026-12-11T17:04:20Z",
   "root-node": "program-open-neural-discovery-commons",
-  "generated-at": "2026-12-12T18:06:54Z",
+  "generated-at": "2026-12-12T18:14:37Z",
   "node-count": 192,
   "nodes": [
     {
@@ -692,8 +692,8 @@
       "path": "datasets/dataset-dandi-000571.md",
       "name": "Intracranial recordings using BCI2000 and the CorTec BrainInterchange (DANDI:000571)",
       "modified": "2026-12-11T17:04:35Z",
-      "provenance-hash": "f349d0439bf5cec064106ad689593aa3b1cd7b0e4d345dcd21c01d428399855c",
-      "summary": "An Ecosystem of Technology and Protocols for Adaptive Neuromodulation Research in HumansThis study aims to develop an ecosystem for the purpose of neuromodulation using the CorTec…",
+      "provenance-hash": "89bd1786e6d688f363155376f596d0987ead0114bd4cef2b8bc8a5d9de5e8453",
+      "summary": "An Ecosystem of Technology and Protocols for Adaptive Neuromodulation Research in Humans. This study develops an ecosystem for adaptive neuromodulation using the CorTec BIC device…",
       "edges": [
         {
           "type": "produced-by",
